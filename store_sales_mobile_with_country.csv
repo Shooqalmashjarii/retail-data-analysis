@@ -1,0 +1,1001 @@
+Date,Product,Category,Brand,Quantity Sold,Unit Price,Total Price,Payment Method,Store Location,Country
+2023-01-23,Zero 5G,Mobile,Infinix,9,937,8433,Mobile Wallet,Alexandria,Egypt
+2023-05-05,iPhone 14,Mobile,Apple,3,174,522,Cash,Dubai,UAE
+2023-05-13,P50,Mobile,Huawei,3,212,636,Cash,Amman,Jordan
+2023-09-14,iPhone 14,Mobile,Apple,5,127,635,Cash,Beirut,Lebanon
+2023-03-23,Galaxy S22,Mobile,Samsung,2,689,1378,Mobile Wallet,Cairo,Egypt
+2023-04-28,AirPods Pro,Accessory,Apple,2,858,1716,Credit Card,Amman,Jordan
+2023-12-20,Galaxy S22,Mobile,Samsung,2,933,1866,Mobile Wallet,Dubai,UAE
+2023-04-17,Huawei Watch,Accessory,Huawei,8,773,6184,Credit Card,Cairo,Egypt
+2023-07-15,Xiaomi Watch,Accessory,Xiaomi,4,964,3856,Credit Card,Amman,Jordan
+2023-05-06,Redmi Note 11,Mobile,Xiaomi,10,301,3010,Credit Card,Giza,Unknown
+2023-02-19,Infinix Earbuds,Accessory,Infinix,7,1108,7756,Credit Card,Riyadh,Saudi Arabia
+2023-09-24,Xiaomi Watch,Accessory,Xiaomi,6,868,5208,Mobile Wallet,Giza,Unknown
+2023-06-25,Galaxy Buds,Accessory,Samsung,4,1193,4772,Credit Card,Alexandria,Egypt
+2023-06-24,Galaxy S21,Mobile,Samsung,10,637,6370,Cash,Amman,Jordan
+2023-02-28,Apple Watch,Accessory,Apple,4,709,2836,Mobile Wallet,Giza,Unknown
+2023-02-23,Galaxy S22,Mobile,Samsung,3,923,2769,Cash,Alexandria,Egypt
+2023-01-26,Galaxy S22,Mobile,Samsung,3,714,2142,Mobile Wallet,Cairo,Egypt
+2023-05-15,iPhone 13,Mobile,Apple,5,313,1565,Mobile Wallet,Beirut,Lebanon
+2023-10-16,Galaxy S22,Mobile,Samsung,8,862,6896,Cash,Beirut,Lebanon
+2023-12-01,Galaxy S21,Mobile,Samsung,8,701,5608,Mobile Wallet,Cairo,Egypt
+2023-06-16,Redmi Note 11,Mobile,Xiaomi,3,693,2079,Credit Card,Giza,Unknown
+2023-04-18,Mate 40,Mobile,Huawei,8,1189,9512,Mobile Wallet,Alexandria,Egypt
+2024-01-01,AirPods Pro,Accessory,Apple,2,257,514,Credit Card,Amman,Jordan
+2023-09-26,Huawei Watch,Accessory,Huawei,2,636,1272,Cash,Cairo,Egypt
+2023-12-06,Redmi Note 12,Mobile,Xiaomi,10,175,1750,Mobile Wallet,Giza,Unknown
+2023-02-25,Galaxy S21,Mobile,Samsung,7,367,2569,Mobile Wallet,Giza,Unknown
+2023-11-20,Note 12,Mobile,Infinix,10,1165,11650,Credit Card,Dubai,UAE
+2023-09-09,Zero 5G,Mobile,Infinix,5,286,1430,Credit Card,Amman,Jordan
+2023-07-04,iPhone 14,Mobile,Apple,1,316,316,Mobile Wallet,Alexandria,Egypt
+2023-12-06,Note 12,Mobile,Infinix,6,653,3918,Credit Card,Cairo,Egypt
+2023-11-19,Note 12,Mobile,Infinix,3,383,1149,Cash,Riyadh,Saudi Arabia
+2023-03-31,Galaxy Watch,Accessory,Samsung,3,448,1344,Mobile Wallet,Alexandria,Egypt
+2023-09-15,iPhone 13,Mobile,Apple,6,278,1668,Credit Card,Dubai,UAE
+2023-04-20,Infinix Earbuds,Accessory,Infinix,4,975,3900,Cash,Cairo,Egypt
+2023-12-05,FreeBuds,Accessory,Huawei,2,475,950,Credit Card,Beirut,Lebanon
+2023-07-07,Galaxy S22,Mobile,Samsung,4,883,3532,Mobile Wallet,Giza,Unknown
+2023-09-26,Redmi Note 12,Mobile,Xiaomi,1,673,673,Credit Card,Amman,Jordan
+2023-11-09,Smart 6,Mobile,Infinix,9,481,4329,Credit Card,Giza,Unknown
+2023-07-07,iPhone 13,Mobile,Apple,3,282,846,Cash,Riyadh,Saudi Arabia
+2023-11-26,Mi Band,Accessory,Xiaomi,10,1032,10320,Cash,Beirut,Lebanon
+2023-01-31,Huawei Watch,Accessory,Huawei,1,553,553,Cash,Dubai,UAE
+2023-01-01,Infinix Earbuds,Accessory,Infinix,10,610,6100,Cash,Amman,Jordan
+2023-12-27,Galaxy S21,Mobile,Samsung,4,253,1012,Credit Card,Alexandria,Egypt
+2023-12-17,Xiaomi Watch,Accessory,Xiaomi,4,912,3648,Cash,Dubai,UAE
+2023-06-10,Zero 5G,Mobile,Infinix,1,699,699,Credit Card,Amman,Jordan
+2023-03-20,Zero 5G,Mobile,Infinix,4,451,1804,Credit Card,Beirut,Lebanon
+2023-06-24,Huawei Watch,Accessory,Huawei,9,340,3060,Cash,Amman,Jordan
+2023-02-21,iPhone 14,Mobile,Apple,5,1012,5060,Cash,Giza,Unknown
+2023-07-14,Galaxy Buds,Accessory,Samsung,4,1107,4428,Cash,Riyadh,Saudi Arabia
+2023-10-18,Infinix Earbuds,Accessory,Infinix,7,962,6734,Credit Card,Riyadh,Saudi Arabia
+2023-10-07,Note 12,Mobile,Infinix,5,621,3105,Credit Card,Cairo,Egypt
+2023-02-15,Mate 40,Mobile,Huawei,4,844,3376,Cash,Riyadh,Saudi Arabia
+2023-08-05,Redmi Note 11,Mobile,Xiaomi,2,769,1538,Cash,Dubai,UAE
+2023-01-18,AirPods Pro,Accessory,Apple,4,559,2236,Cash,Amman,Jordan
+2023-09-27,Galaxy Buds,Accessory,Samsung,8,752,6016,Cash,Amman,Jordan
+2023-09-13,Zero 5G,Mobile,Infinix,8,816,6528,Mobile Wallet,Dubai,UAE
+2023-12-11,Redmi Note 12,Mobile,Xiaomi,4,1195,4780,Mobile Wallet,Amman,Jordan
+2023-02-24,Infinix Earbuds,Accessory,Infinix,5,660,3300,Credit Card,Amman,Jordan
+2023-12-10,Galaxy S21,Mobile,Samsung,6,230,1380,Credit Card,Amman,Jordan
+2023-04-09,P50,Mobile,Huawei,4,704,2816,Credit Card,Cairo,Egypt
+2023-06-28,Galaxy Buds,Accessory,Samsung,7,805,5635,Cash,Amman,Jordan
+2023-05-15,Redmi Note 12,Mobile,Xiaomi,10,896,8960,Mobile Wallet,Giza,Unknown
+2023-09-21,iPhone 14,Mobile,Apple,8,865,6920,Credit Card,Dubai,UAE
+2023-02-26,iPhone 13,Mobile,Apple,1,568,568,Credit Card,Amman,Jordan
+2023-12-17,Infinix Earbuds,Accessory,Infinix,8,170,1360,Cash,Amman,Jordan
+2023-08-15,iPhone 14,Mobile,Apple,7,378,2646,Mobile Wallet,Beirut,Lebanon
+2023-10-16,iPhone 13,Mobile,Apple,1,551,551,Credit Card,Cairo,Egypt
+2023-11-11,Redmi Note 11,Mobile,Xiaomi,8,413,3304,Mobile Wallet,Alexandria,Egypt
+2023-08-25,AirPods Pro,Accessory,Apple,7,535,3745,Cash,Beirut,Lebanon
+2023-06-30,FreeBuds,Accessory,Huawei,9,606,5454,Cash,Alexandria,Egypt
+2023-04-08,Infinix Earbuds,Accessory,Infinix,6,370,2220,Credit Card,Cairo,Egypt
+2023-01-17,Galaxy S22,Mobile,Samsung,7,114,798,Cash,Cairo,Egypt
+2023-08-12,Huawei Watch,Accessory,Huawei,10,282,2820,Cash,Cairo,Egypt
+2023-07-26,Zero 5G,Mobile,Infinix,8,750,6000,Cash,Amman,Jordan
+2023-01-19,Infinix Earbuds,Accessory,Infinix,2,857,1714,Mobile Wallet,Alexandria,Egypt
+2023-10-22,iPhone 14,Mobile,Apple,10,832,8320,Mobile Wallet,Riyadh,Saudi Arabia
+2023-09-03,Mi Band,Accessory,Xiaomi,8,544,4352,Mobile Wallet,Alexandria,Egypt
+2023-05-05,Zero 5G,Mobile,Infinix,9,443,3987,Mobile Wallet,Dubai,UAE
+2023-02-27,FreeBuds,Accessory,Huawei,3,686,2058,Mobile Wallet,Giza,Unknown
+2023-05-01,Mate 40,Mobile,Huawei,3,781,2343,Cash,Beirut,Lebanon
+2023-04-29,Mi Band,Accessory,Xiaomi,3,885,2655,Mobile Wallet,Dubai,UAE
+2023-11-09,Xiaomi Watch,Accessory,Xiaomi,7,987,6909,Mobile Wallet,Cairo,Egypt
+2023-02-27,Galaxy S22,Mobile,Samsung,2,935,1870,Mobile Wallet,Riyadh,Saudi Arabia
+2023-05-08,Note 12,Mobile,Infinix,9,459,4131,Cash,Giza,Unknown
+2023-11-09,Redmi Note 12,Mobile,Xiaomi,10,103,1030,Credit Card,Alexandria,Egypt
+2023-06-21,iPhone 14,Mobile,Apple,1,960,960,Cash,Alexandria,Egypt
+2023-07-29,Galaxy Watch,Accessory,Samsung,7,162,1134,Credit Card,Riyadh,Saudi Arabia
+2023-01-28,Xiaomi Watch,Accessory,Xiaomi,10,1029,10290,Cash,Riyadh,Saudi Arabia
+2023-08-23,Xiaomi Watch,Accessory,Xiaomi,7,290,2030,Cash,Alexandria,Egypt
+2023-09-19,Note 12,Mobile,Infinix,9,771,6939,Mobile Wallet,Riyadh,Saudi Arabia
+2023-08-07,Redmi Note 12,Mobile,Xiaomi,1,810,810,Cash,Cairo,Egypt
+2023-05-13,P50,Mobile,Huawei,3,1165,3495,Credit Card,Alexandria,Egypt
+2023-03-05,iPhone 14,Mobile,Apple,8,771,6168,Mobile Wallet,Cairo,Egypt
+2023-12-20,P50,Mobile,Huawei,7,949,6643,Credit Card,Riyadh,Saudi Arabia
+2023-10-24,P50,Mobile,Huawei,4,466,1864,Cash,Dubai,UAE
+2023-02-24,Apple Watch,Accessory,Apple,1,491,491,Mobile Wallet,Beirut,Lebanon
+2023-11-08,Galaxy S21,Mobile,Samsung,5,1195,5975,Cash,Alexandria,Egypt
+2023-06-28,Infinix Earbuds,Accessory,Infinix,5,485,2425,Cash,Amman,Jordan
+2023-01-29,Galaxy S21,Mobile,Samsung,8,487,3896,Cash,Alexandria,Egypt
+2023-02-02,Zero 5G,Mobile,Infinix,1,164,164,Mobile Wallet,Alexandria,Egypt
+2023-04-15,iPhone 13,Mobile,Apple,6,616,3696,Mobile Wallet,Riyadh,Saudi Arabia
+2023-04-02,Xiaomi Watch,Accessory,Xiaomi,9,463,4167,Credit Card,Riyadh,Saudi Arabia
+2023-06-29,Xiaomi Watch,Accessory,Xiaomi,8,536,4288,Credit Card,Riyadh,Saudi Arabia
+2023-12-29,Xiaomi Watch,Accessory,Xiaomi,9,127,1143,Mobile Wallet,Alexandria,Egypt
+2023-01-21,Zero 5G,Mobile,Infinix,5,1136,5680,Mobile Wallet,Dubai,UAE
+2023-11-09,Huawei Watch,Accessory,Huawei,9,958,8622,Mobile Wallet,Dubai,UAE
+2023-10-22,Galaxy Buds,Accessory,Samsung,1,1181,1181,Cash,Alexandria,Egypt
+2023-06-15,Zero 5G,Mobile,Infinix,7,520,3640,Credit Card,Beirut,Lebanon
+2023-10-25,Apple Watch,Accessory,Apple,8,765,6120,Mobile Wallet,Giza,Unknown
+2023-06-21,Apple Watch,Accessory,Apple,8,611,4888,Mobile Wallet,Riyadh,Saudi Arabia
+2023-02-07,Infinix Earbuds,Accessory,Infinix,7,785,5495,Mobile Wallet,Riyadh,Saudi Arabia
+2023-05-30,iPhone 13,Mobile,Apple,1,128,128,Cash,Cairo,Egypt
+2023-04-07,Redmi Note 12,Mobile,Xiaomi,9,817,7353,Cash,Riyadh,Saudi Arabia
+2023-03-28,Galaxy Watch,Accessory,Samsung,8,1174,9392,Cash,Beirut,Lebanon
+2023-08-07,P50,Mobile,Huawei,9,306,2754,Cash,Dubai,UAE
+2023-09-12,P50,Mobile,Huawei,1,560,560,Mobile Wallet,Alexandria,Egypt
+2023-01-14,Mate 40,Mobile,Huawei,9,263,2367,Mobile Wallet,Riyadh,Saudi Arabia
+2023-01-31,Mi Band,Accessory,Xiaomi,2,949,1898,Cash,Amman,Jordan
+2023-01-10,Note 12,Mobile,Infinix,5,819,4095,Credit Card,Cairo,Egypt
+2023-04-11,AirPods Pro,Accessory,Apple,5,498,2490,Mobile Wallet,Alexandria,Egypt
+2023-01-10,Smart 6,Mobile,Infinix,2,342,684,Cash,Riyadh,Saudi Arabia
+2023-06-18,P50,Mobile,Huawei,6,1110,6660,Cash,Cairo,Egypt
+2023-07-27,Galaxy S22,Mobile,Samsung,1,594,594,Mobile Wallet,Cairo,Egypt
+2023-01-01,Apple Watch,Accessory,Apple,1,159,159,Credit Card,Cairo,Egypt
+2023-11-29,Xiaomi Watch,Accessory,Xiaomi,8,258,2064,Cash,Amman,Jordan
+2023-03-05,AirPods Pro,Accessory,Apple,5,667,3335,Mobile Wallet,Riyadh,Saudi Arabia
+2023-10-21,Redmi Note 12,Mobile,Xiaomi,8,1091,8728,Mobile Wallet,Riyadh,Saudi Arabia
+2023-06-28,Huawei Watch,Accessory,Huawei,1,395,395,Credit Card,Alexandria,Egypt
+2023-09-30,iPhone 14,Mobile,Apple,9,835,7515,Mobile Wallet,Alexandria,Egypt
+2023-08-30,Mi Band,Accessory,Xiaomi,6,292,1752,Credit Card,Cairo,Egypt
+2023-05-04,Note 12,Mobile,Infinix,7,1121,7847,Mobile Wallet,Giza,Unknown
+2023-06-05,iPhone 13,Mobile,Apple,7,348,2436,Mobile Wallet,Beirut,Lebanon
+2023-10-11,FreeBuds,Accessory,Huawei,4,1064,4256,Cash,Dubai,UAE
+2023-04-15,Redmi Note 11,Mobile,Xiaomi,3,299,897,Cash,Alexandria,Egypt
+2023-09-04,Zero 5G,Mobile,Infinix,6,216,1296,Credit Card,Dubai,UAE
+2023-03-31,Redmi Note 12,Mobile,Xiaomi,1,628,628,Cash,Alexandria,Egypt
+2023-10-19,Infinix Earbuds,Accessory,Infinix,5,273,1365,Mobile Wallet,Amman,Jordan
+2023-04-05,Note 12,Mobile,Infinix,1,249,249,Mobile Wallet,Riyadh,Saudi Arabia
+2023-09-10,Galaxy S21,Mobile,Samsung,2,366,732,Cash,Riyadh,Saudi Arabia
+2023-09-28,iPhone 13,Mobile,Apple,5,878,4390,Cash,Alexandria,Egypt
+2023-07-02,Huawei Watch,Accessory,Huawei,9,850,7650,Credit Card,Beirut,Lebanon
+2023-04-26,P50,Mobile,Huawei,8,1000,8000,Credit Card,Amman,Jordan
+2023-03-16,Smart 6,Mobile,Infinix,5,910,4550,Credit Card,Cairo,Egypt
+2023-11-14,Infinix Earbuds,Accessory,Infinix,8,504,4032,Mobile Wallet,Beirut,Lebanon
+2023-08-13,AirPods Pro,Accessory,Apple,2,1076,2152,Cash,Alexandria,Egypt
+2023-09-08,AirPods Pro,Accessory,Apple,8,1024,8192,Mobile Wallet,Alexandria,Egypt
+2023-01-17,FreeBuds,Accessory,Huawei,5,512,2560,Credit Card,Amman,Jordan
+2023-08-27,Huawei Watch,Accessory,Huawei,4,832,3328,Mobile Wallet,Cairo,Egypt
+2023-05-18,Mi Band,Accessory,Xiaomi,4,884,3536,Cash,Riyadh,Saudi Arabia
+2023-03-09,AirPods Pro,Accessory,Apple,1,577,577,Credit Card,Giza,Unknown
+2023-11-30,Galaxy Watch,Accessory,Samsung,5,195,975,Cash,Amman,Jordan
+2023-01-22,Mate 40,Mobile,Huawei,3,1095,3285,Cash,Alexandria,Egypt
+2023-03-28,FreeBuds,Accessory,Huawei,1,1055,1055,Mobile Wallet,Riyadh,Saudi Arabia
+2023-10-14,iPhone 14,Mobile,Apple,2,598,1196,Mobile Wallet,Giza,Unknown
+2023-04-05,Mate 40,Mobile,Huawei,4,316,1264,Credit Card,Beirut,Lebanon
+2023-12-17,Zero 5G,Mobile,Infinix,7,1105,7735,Credit Card,Giza,Unknown
+2023-08-22,Smart 6,Mobile,Infinix,2,424,848,Cash,Alexandria,Egypt
+2023-09-15,Note 12,Mobile,Infinix,8,1190,9520,Mobile Wallet,Dubai,UAE
+2023-12-04,P50,Mobile,Huawei,7,128,896,Mobile Wallet,Dubai,UAE
+2023-07-30,Galaxy S21,Mobile,Samsung,1,515,515,Cash,Cairo,Egypt
+2023-12-18,Note 12,Mobile,Infinix,9,343,3087,Credit Card,Amman,Jordan
+2023-11-17,Mate 40,Mobile,Huawei,8,125,1000,Credit Card,Giza,Unknown
+2023-11-13,Apple Watch,Accessory,Apple,5,119,595,Cash,Dubai,UAE
+2023-12-20,Apple Watch,Accessory,Apple,3,1010,3030,Credit Card,Beirut,Lebanon
+2023-02-01,iPhone 14,Mobile,Apple,4,271,1084,Mobile Wallet,Riyadh,Saudi Arabia
+2023-06-22,Infinix Earbuds,Accessory,Infinix,3,293,879,Cash,Cairo,Egypt
+2023-08-05,Galaxy Buds,Accessory,Samsung,3,805,2415,Mobile Wallet,Riyadh,Saudi Arabia
+2023-05-30,Galaxy S21,Mobile,Samsung,5,238,1190,Mobile Wallet,Giza,Unknown
+2023-06-14,Smart 6,Mobile,Infinix,3,138,414,Credit Card,Cairo,Egypt
+2023-12-06,Redmi Note 11,Mobile,Xiaomi,10,182,1820,Cash,Giza,Unknown
+2023-10-16,Mate 40,Mobile,Huawei,9,1124,10116,Cash,Riyadh,Saudi Arabia
+2023-05-13,P50,Mobile,Huawei,8,1028,8224,Credit Card,Dubai,UAE
+2023-12-25,Xiaomi Watch,Accessory,Xiaomi,10,416,4160,Cash,Amman,Jordan
+2023-05-05,Xiaomi Watch,Accessory,Xiaomi,3,1141,3423,Credit Card,Riyadh,Saudi Arabia
+2023-11-29,FreeBuds,Accessory,Huawei,9,732,6588,Cash,Dubai,UAE
+2023-11-21,Mi Band,Accessory,Xiaomi,10,821,8210,Credit Card,Amman,Jordan
+2023-09-20,Redmi Note 11,Mobile,Xiaomi,2,759,1518,Mobile Wallet,Riyadh,Saudi Arabia
+2023-07-09,Zero 5G,Mobile,Infinix,10,1049,10490,Cash,Amman,Jordan
+2023-01-16,Zero 5G,Mobile,Infinix,1,501,501,Cash,Giza,Unknown
+2023-01-22,Galaxy Watch,Accessory,Samsung,7,1149,8043,Mobile Wallet,Dubai,UAE
+2023-06-09,Zero 5G,Mobile,Infinix,3,833,2499,Credit Card,Cairo,Egypt
+2023-08-19,Galaxy Buds,Accessory,Samsung,4,1001,4004,Cash,Giza,Unknown
+2023-09-08,AirPods Pro,Accessory,Apple,5,318,1590,Mobile Wallet,Alexandria,Egypt
+2023-10-22,Apple Watch,Accessory,Apple,10,489,4890,Mobile Wallet,Giza,Unknown
+2023-09-09,Galaxy Buds,Accessory,Samsung,1,606,606,Credit Card,Giza,Unknown
+2023-04-24,Xiaomi Watch,Accessory,Xiaomi,4,324,1296,Credit Card,Cairo,Egypt
+2023-06-10,iPhone 13,Mobile,Apple,3,283,849,Credit Card,Riyadh,Saudi Arabia
+2023-08-07,Galaxy Watch,Accessory,Samsung,6,1193,7158,Cash,Riyadh,Saudi Arabia
+2023-04-02,Infinix Earbuds,Accessory,Infinix,1,663,663,Mobile Wallet,Amman,Jordan
+2023-07-01,Redmi Note 11,Mobile,Xiaomi,4,966,3864,Mobile Wallet,Giza,Unknown
+2023-09-02,Galaxy S22,Mobile,Samsung,4,1139,4556,Mobile Wallet,Giza,Unknown
+2023-10-17,Apple Watch,Accessory,Apple,1,831,831,Mobile Wallet,Beirut,Lebanon
+2023-07-17,Galaxy S22,Mobile,Samsung,4,1008,4032,Cash,Cairo,Egypt
+2023-06-18,FreeBuds,Accessory,Huawei,4,901,3604,Credit Card,Riyadh,Saudi Arabia
+2023-10-12,Mi Band,Accessory,Xiaomi,3,219,657,Cash,Dubai,UAE
+2023-02-25,Redmi Note 12,Mobile,Xiaomi,10,913,9130,Mobile Wallet,Alexandria,Egypt
+2023-03-07,Mi Band,Accessory,Xiaomi,4,907,3628,Cash,Alexandria,Egypt
+2023-05-14,Mi Band,Accessory,Xiaomi,5,647,3235,Cash,Alexandria,Egypt
+2023-05-20,Redmi Note 11,Mobile,Xiaomi,9,361,3249,Mobile Wallet,Beirut,Lebanon
+2023-03-12,Xiaomi Watch,Accessory,Xiaomi,3,212,636,Cash,Beirut,Lebanon
+2023-02-16,Galaxy Watch,Accessory,Samsung,8,1182,9456,Credit Card,Giza,Unknown
+2023-01-06,Mate 40,Mobile,Huawei,2,332,664,Cash,Amman,Jordan
+2023-04-09,Apple Watch,Accessory,Apple,2,965,1930,Cash,Giza,Unknown
+2023-08-09,Smart 6,Mobile,Infinix,9,646,5814,Mobile Wallet,Amman,Jordan
+2023-11-10,iPhone 14,Mobile,Apple,10,1015,10150,Credit Card,Dubai,UAE
+2023-05-11,Galaxy Buds,Accessory,Samsung,7,267,1869,Cash,Giza,Unknown
+2023-10-16,Zero 5G,Mobile,Infinix,4,765,3060,Mobile Wallet,Dubai,UAE
+2023-03-13,Zero 5G,Mobile,Infinix,10,821,8210,Cash,Alexandria,Egypt
+2023-09-21,iPhone 14,Mobile,Apple,2,743,1486,Credit Card,Alexandria,Egypt
+2023-03-20,AirPods Pro,Accessory,Apple,2,569,1138,Credit Card,Amman,Jordan
+2023-01-25,P50,Mobile,Huawei,4,360,1440,Cash,Dubai,UAE
+2023-08-05,P50,Mobile,Huawei,6,566,3396,Cash,Giza,Unknown
+2023-03-12,Galaxy Watch,Accessory,Samsung,4,775,3100,Credit Card,Cairo,Egypt
+2023-04-22,Redmi Note 12,Mobile,Xiaomi,1,850,850,Mobile Wallet,Cairo,Egypt
+2023-04-01,Galaxy Watch,Accessory,Samsung,6,1102,6612,Cash,Amman,Jordan
+2023-07-10,Galaxy Buds,Accessory,Samsung,10,410,4100,Mobile Wallet,Alexandria,Egypt
+2023-04-13,iPhone 13,Mobile,Apple,8,749,5992,Cash,Amman,Jordan
+2023-07-09,FreeBuds,Accessory,Huawei,2,1077,2154,Mobile Wallet,Giza,Unknown
+2023-11-05,Galaxy Watch,Accessory,Samsung,5,162,810,Mobile Wallet,Amman,Jordan
+2023-01-25,Redmi Note 12,Mobile,Xiaomi,10,1078,10780,Cash,Alexandria,Egypt
+2023-06-23,Mi Band,Accessory,Xiaomi,10,1184,11840,Cash,Cairo,Egypt
+2023-09-19,FreeBuds,Accessory,Huawei,5,1152,5760,Cash,Dubai,UAE
+2023-04-23,Note 12,Mobile,Infinix,10,1120,11200,Credit Card,Giza,Unknown
+2023-09-13,Huawei Watch,Accessory,Huawei,4,478,1912,Credit Card,Alexandria,Egypt
+2023-09-26,Huawei Watch,Accessory,Huawei,9,118,1062,Mobile Wallet,Dubai,UAE
+2023-08-24,Redmi Note 12,Mobile,Xiaomi,5,602,3010,Credit Card,Amman,Jordan
+2023-10-18,Apple Watch,Accessory,Apple,10,1116,11160,Credit Card,Alexandria,Egypt
+2023-04-15,P50,Mobile,Huawei,1,128,128,Credit Card,Beirut,Lebanon
+2023-04-27,Mate 40,Mobile,Huawei,3,821,2463,Mobile Wallet,Giza,Unknown
+2023-05-09,Huawei Watch,Accessory,Huawei,2,486,972,Cash,Riyadh,Saudi Arabia
+2023-05-26,Redmi Note 11,Mobile,Xiaomi,8,174,1392,Credit Card,Giza,Unknown
+2023-11-10,Note 12,Mobile,Infinix,3,1007,3021,Mobile Wallet,Amman,Jordan
+2023-12-20,AirPods Pro,Accessory,Apple,4,594,2376,Mobile Wallet,Cairo,Egypt
+2023-11-17,Galaxy S22,Mobile,Samsung,3,109,327,Cash,Giza,Unknown
+2023-11-23,FreeBuds,Accessory,Huawei,10,1142,11420,Mobile Wallet,Beirut,Lebanon
+2023-01-09,Xiaomi Watch,Accessory,Xiaomi,10,684,6840,Credit Card,Alexandria,Egypt
+2023-12-13,FreeBuds,Accessory,Huawei,9,158,1422,Cash,Alexandria,Egypt
+2023-07-22,Infinix Earbuds,Accessory,Infinix,8,882,7056,Cash,Riyadh,Saudi Arabia
+2023-10-04,Huawei Watch,Accessory,Huawei,1,263,263,Cash,Giza,Unknown
+2023-06-27,Galaxy S21,Mobile,Samsung,9,467,4203,Credit Card,Riyadh,Saudi Arabia
+2023-12-26,Galaxy Buds,Accessory,Samsung,4,449,1796,Credit Card,Amman,Jordan
+2023-09-01,Mate 40,Mobile,Huawei,7,817,5719,Credit Card,Cairo,Egypt
+2023-10-24,Redmi Note 12,Mobile,Xiaomi,5,268,1340,Cash,Cairo,Egypt
+2023-05-25,P50,Mobile,Huawei,7,967,6769,Cash,Amman,Jordan
+2023-05-16,Mi Band,Accessory,Xiaomi,8,684,5472,Credit Card,Riyadh,Saudi Arabia
+2023-09-21,Note 12,Mobile,Infinix,3,346,1038,Credit Card,Amman,Jordan
+2023-12-03,Galaxy Buds,Accessory,Samsung,1,515,515,Credit Card,Amman,Jordan
+2023-04-30,Galaxy S21,Mobile,Samsung,3,247,741,Credit Card,Dubai,UAE
+2023-08-20,Huawei Watch,Accessory,Huawei,1,918,918,Cash,Cairo,Egypt
+2023-05-21,Mate 40,Mobile,Huawei,3,394,1182,Credit Card,Cairo,Egypt
+2023-05-16,Galaxy S21,Mobile,Samsung,8,565,4520,Mobile Wallet,Beirut,Lebanon
+2023-03-13,Mate 40,Mobile,Huawei,8,526,4208,Cash,Dubai,UAE
+2023-08-27,Smart 6,Mobile,Infinix,2,694,1388,Mobile Wallet,Amman,Jordan
+2023-10-11,Galaxy Buds,Accessory,Samsung,2,643,1286,Cash,Beirut,Lebanon
+2023-08-28,Apple Watch,Accessory,Apple,1,191,191,Credit Card,Riyadh,Saudi Arabia
+2023-05-29,Infinix Earbuds,Accessory,Infinix,9,937,8433,Cash,Giza,Unknown
+2023-01-08,Zero 5G,Mobile,Infinix,9,676,6084,Cash,Cairo,Egypt
+2023-04-10,Galaxy Buds,Accessory,Samsung,8,185,1480,Cash,Dubai,UAE
+2023-11-21,Xiaomi Watch,Accessory,Xiaomi,10,820,8200,Mobile Wallet,Dubai,UAE
+2023-05-22,Redmi Note 11,Mobile,Xiaomi,9,668,6012,Mobile Wallet,Giza,Unknown
+2023-11-21,Note 12,Mobile,Infinix,6,790,4740,Mobile Wallet,Giza,Unknown
+2023-08-14,Infinix Earbuds,Accessory,Infinix,2,595,1190,Credit Card,Riyadh,Saudi Arabia
+2023-09-10,P50,Mobile,Huawei,10,787,7870,Mobile Wallet,Giza,Unknown
+2023-03-13,Apple Watch,Accessory,Apple,7,876,6132,Cash,Riyadh,Saudi Arabia
+2023-08-25,Redmi Note 12,Mobile,Xiaomi,3,319,957,Credit Card,Riyadh,Saudi Arabia
+2023-03-02,P50,Mobile,Huawei,10,590,5900,Cash,Cairo,Egypt
+2023-06-02,Apple Watch,Accessory,Apple,9,306,2754,Cash,Dubai,UAE
+2023-01-13,Infinix Earbuds,Accessory,Infinix,9,762,6858,Cash,Dubai,UAE
+2023-01-28,Infinix Earbuds,Accessory,Infinix,7,426,2982,Mobile Wallet,Amman,Jordan
+2023-09-14,FreeBuds,Accessory,Huawei,8,999,7992,Mobile Wallet,Beirut,Lebanon
+2023-12-18,AirPods Pro,Accessory,Apple,1,506,506,Cash,Riyadh,Saudi Arabia
+2023-12-09,Zero 5G,Mobile,Infinix,4,916,3664,Cash,Alexandria,Egypt
+2023-05-15,Mi Band,Accessory,Xiaomi,2,827,1654,Cash,Giza,Unknown
+2023-10-16,Redmi Note 11,Mobile,Xiaomi,8,944,7552,Cash,Dubai,UAE
+2023-02-15,Note 12,Mobile,Infinix,7,1160,8120,Cash,Giza,Unknown
+2023-06-22,AirPods Pro,Accessory,Apple,6,194,1164,Credit Card,Alexandria,Egypt
+2023-11-01,Redmi Note 11,Mobile,Xiaomi,3,349,1047,Mobile Wallet,Giza,Unknown
+2023-05-20,iPhone 13,Mobile,Apple,9,435,3915,Credit Card,Beirut,Lebanon
+2023-06-14,Mi Band,Accessory,Xiaomi,6,658,3948,Mobile Wallet,Dubai,UAE
+2023-07-30,Redmi Note 12,Mobile,Xiaomi,10,310,3100,Credit Card,Amman,Jordan
+2023-08-01,Apple Watch,Accessory,Apple,6,716,4296,Mobile Wallet,Amman,Jordan
+2023-03-02,P50,Mobile,Huawei,10,386,3860,Credit Card,Alexandria,Egypt
+2023-04-12,Smart 6,Mobile,Infinix,5,1178,5890,Mobile Wallet,Alexandria,Egypt
+2023-04-29,Galaxy S22,Mobile,Samsung,6,982,5892,Mobile Wallet,Cairo,Egypt
+2023-04-09,Redmi Note 12,Mobile,Xiaomi,8,896,7168,Cash,Dubai,UAE
+2023-07-22,Zero 5G,Mobile,Infinix,1,141,141,Cash,Dubai,UAE
+2023-08-21,AirPods Pro,Accessory,Apple,10,1081,10810,Credit Card,Amman,Jordan
+2023-09-15,Galaxy S21,Mobile,Samsung,3,357,1071,Mobile Wallet,Giza,Unknown
+2023-07-12,FreeBuds,Accessory,Huawei,2,677,1354,Credit Card,Beirut,Lebanon
+2023-07-01,Mate 40,Mobile,Huawei,7,481,3367,Credit Card,Riyadh,Saudi Arabia
+2023-05-04,AirPods Pro,Accessory,Apple,2,166,332,Mobile Wallet,Giza,Unknown
+2023-07-25,Xiaomi Watch,Accessory,Xiaomi,10,165,1650,Credit Card,Amman,Jordan
+2023-08-09,Redmi Note 11,Mobile,Xiaomi,8,762,6096,Credit Card,Dubai,UAE
+2023-11-13,Smart 6,Mobile,Infinix,9,714,6426,Mobile Wallet,Dubai,UAE
+2023-09-14,Note 12,Mobile,Infinix,10,222,2220,Credit Card,Cairo,Egypt
+2023-05-26,AirPods Pro,Accessory,Apple,7,1178,8246,Cash,Alexandria,Egypt
+2023-12-24,Xiaomi Watch,Accessory,Xiaomi,3,436,1308,Mobile Wallet,Amman,Jordan
+2023-07-01,Redmi Note 12,Mobile,Xiaomi,6,549,3294,Mobile Wallet,Riyadh,Saudi Arabia
+2023-07-18,iPhone 14,Mobile,Apple,6,1145,6870,Credit Card,Alexandria,Egypt
+2023-12-22,P50,Mobile,Huawei,7,376,2632,Credit Card,Alexandria,Egypt
+2023-07-22,Zero 5G,Mobile,Infinix,5,952,4760,Mobile Wallet,Giza,Unknown
+2023-01-15,Infinix Earbuds,Accessory,Infinix,4,129,516,Credit Card,Dubai,UAE
+2023-06-30,P50,Mobile,Huawei,4,126,504,Cash,Giza,Unknown
+2023-07-08,Infinix Earbuds,Accessory,Infinix,8,704,5632,Cash,Giza,Unknown
+2023-08-16,Galaxy S21,Mobile,Samsung,1,1100,1100,Mobile Wallet,Dubai,UAE
+2023-01-20,Galaxy S21,Mobile,Samsung,9,524,4716,Credit Card,Dubai,UAE
+2023-02-14,Galaxy Buds,Accessory,Samsung,3,195,585,Credit Card,Beirut,Lebanon
+2023-11-12,Galaxy S22,Mobile,Samsung,10,1060,10600,Mobile Wallet,Amman,Jordan
+2023-12-25,AirPods Pro,Accessory,Apple,1,986,986,Cash,Cairo,Egypt
+2023-03-22,Zero 5G,Mobile,Infinix,8,475,3800,Cash,Riyadh,Saudi Arabia
+2023-03-08,Zero 5G,Mobile,Infinix,8,1018,8144,Credit Card,Alexandria,Egypt
+2023-08-03,Mi Band,Accessory,Xiaomi,3,324,972,Mobile Wallet,Amman,Jordan
+2023-09-12,Note 12,Mobile,Infinix,4,736,2944,Credit Card,Riyadh,Saudi Arabia
+2023-02-13,iPhone 13,Mobile,Apple,3,456,1368,Mobile Wallet,Amman,Jordan
+2023-07-30,Galaxy Buds,Accessory,Samsung,7,123,861,Credit Card,Dubai,UAE
+2023-07-31,Note 12,Mobile,Infinix,10,136,1360,Credit Card,Alexandria,Egypt
+2023-11-24,iPhone 13,Mobile,Apple,3,800,2400,Mobile Wallet,Alexandria,Egypt
+2023-10-24,FreeBuds,Accessory,Huawei,1,1024,1024,Cash,Cairo,Egypt
+2023-11-29,Galaxy S22,Mobile,Samsung,10,1058,10580,Mobile Wallet,Riyadh,Saudi Arabia
+2023-07-03,AirPods Pro,Accessory,Apple,4,1095,4380,Mobile Wallet,Giza,Unknown
+2023-04-01,Mate 40,Mobile,Huawei,8,832,6656,Cash,Riyadh,Saudi Arabia
+2023-08-28,Note 12,Mobile,Infinix,10,151,1510,Cash,Giza,Unknown
+2023-04-18,Zero 5G,Mobile,Infinix,1,478,478,Credit Card,Dubai,UAE
+2023-08-16,Galaxy Watch,Accessory,Samsung,8,845,6760,Cash,Dubai,UAE
+2023-02-12,iPhone 14,Mobile,Apple,8,300,2400,Cash,Alexandria,Egypt
+2023-05-09,Xiaomi Watch,Accessory,Xiaomi,10,554,5540,Credit Card,Alexandria,Egypt
+2023-07-19,Mate 40,Mobile,Huawei,2,690,1380,Mobile Wallet,Cairo,Egypt
+2023-09-05,FreeBuds,Accessory,Huawei,10,372,3720,Cash,Giza,Unknown
+2023-09-26,Mate 40,Mobile,Huawei,3,811,2433,Credit Card,Alexandria,Egypt
+2023-03-30,Redmi Note 12,Mobile,Xiaomi,7,827,5789,Mobile Wallet,Beirut,Lebanon
+2023-05-31,Huawei Watch,Accessory,Huawei,1,1167,1167,Mobile Wallet,Dubai,UAE
+2023-03-29,Huawei Watch,Accessory,Huawei,6,942,5652,Credit Card,Beirut,Lebanon
+2023-06-20,AirPods Pro,Accessory,Apple,9,382,3438,Mobile Wallet,Giza,Unknown
+2023-11-09,Redmi Note 12,Mobile,Xiaomi,5,419,2095,Credit Card,Dubai,UAE
+2023-04-03,FreeBuds,Accessory,Huawei,4,349,1396,Mobile Wallet,Amman,Jordan
+2023-01-08,Mi Band,Accessory,Xiaomi,8,965,7720,Mobile Wallet,Amman,Jordan
+2023-08-31,Apple Watch,Accessory,Apple,8,1159,9272,Mobile Wallet,Giza,Unknown
+2023-06-27,FreeBuds,Accessory,Huawei,1,1092,1092,Mobile Wallet,Cairo,Egypt
+2023-04-16,Redmi Note 11,Mobile,Xiaomi,6,1100,6600,Mobile Wallet,Giza,Unknown
+2023-07-27,Apple Watch,Accessory,Apple,4,581,2324,Credit Card,Cairo,Egypt
+2023-06-23,Mate 40,Mobile,Huawei,9,725,6525,Credit Card,Beirut,Lebanon
+2023-11-09,Apple Watch,Accessory,Apple,2,391,782,Cash,Giza,Unknown
+2023-05-14,Xiaomi Watch,Accessory,Xiaomi,7,1180,8260,Mobile Wallet,Amman,Jordan
+2023-07-12,Infinix Earbuds,Accessory,Infinix,4,907,3628,Mobile Wallet,Giza,Unknown
+2023-02-10,Mate 40,Mobile,Huawei,1,957,957,Credit Card,Dubai,UAE
+2023-08-04,Huawei Watch,Accessory,Huawei,9,633,5697,Mobile Wallet,Amman,Jordan
+2023-09-23,FreeBuds,Accessory,Huawei,4,911,3644,Mobile Wallet,Beirut,Lebanon
+2023-05-13,Infinix Earbuds,Accessory,Infinix,7,916,6412,Credit Card,Dubai,UAE
+2023-08-28,Note 12,Mobile,Infinix,10,246,2460,Cash,Riyadh,Saudi Arabia
+2023-10-19,P50,Mobile,Huawei,7,169,1183,Credit Card,Dubai,UAE
+2023-01-28,AirPods Pro,Accessory,Apple,7,966,6762,Credit Card,Amman,Jordan
+2023-11-19,Galaxy S22,Mobile,Samsung,7,1119,7833,Cash,Dubai,UAE
+2023-07-06,Mate 40,Mobile,Huawei,2,444,888,Credit Card,Amman,Jordan
+2023-07-01,Galaxy S21,Mobile,Samsung,6,919,5514,Credit Card,Riyadh,Saudi Arabia
+2023-01-04,Mate 40,Mobile,Huawei,5,995,4975,Credit Card,Riyadh,Saudi Arabia
+2023-04-01,Galaxy Buds,Accessory,Samsung,2,356,712,Cash,Alexandria,Egypt
+2023-04-22,Redmi Note 11,Mobile,Xiaomi,2,132,264,Cash,Giza,Unknown
+2023-06-03,iPhone 14,Mobile,Apple,8,251,2008,Credit Card,Riyadh,Saudi Arabia
+2023-07-06,Redmi Note 12,Mobile,Xiaomi,9,236,2124,Credit Card,Riyadh,Saudi Arabia
+2023-04-27,Apple Watch,Accessory,Apple,8,1046,8368,Cash,Dubai,UAE
+2023-10-06,iPhone 14,Mobile,Apple,8,1171,9368,Cash,Amman,Jordan
+2023-07-18,iPhone 14,Mobile,Apple,1,291,291,Cash,Giza,Unknown
+2023-03-28,iPhone 14,Mobile,Apple,4,814,3256,Mobile Wallet,Amman,Jordan
+2023-02-21,Galaxy Watch,Accessory,Samsung,2,1021,2042,Credit Card,Dubai,UAE
+2023-07-10,Infinix Earbuds,Accessory,Infinix,3,555,1665,Cash,Beirut,Lebanon
+2023-08-20,Zero 5G,Mobile,Infinix,9,1036,9324,Credit Card,Alexandria,Egypt
+2023-12-06,Galaxy S22,Mobile,Samsung,5,841,4205,Credit Card,Amman,Jordan
+2023-05-26,P50,Mobile,Huawei,3,604,1812,Mobile Wallet,Giza,Unknown
+2023-12-12,iPhone 14,Mobile,Apple,2,356,712,Credit Card,Riyadh,Saudi Arabia
+2023-10-22,Zero 5G,Mobile,Infinix,1,902,902,Mobile Wallet,Amman,Jordan
+2023-05-11,FreeBuds,Accessory,Huawei,3,587,1761,Mobile Wallet,Alexandria,Egypt
+2023-06-27,Infinix Earbuds,Accessory,Infinix,5,684,3420,Mobile Wallet,Giza,Unknown
+2023-08-20,Redmi Note 11,Mobile,Xiaomi,10,127,1270,Cash,Giza,Unknown
+2023-11-22,Infinix Earbuds,Accessory,Infinix,2,174,348,Credit Card,Giza,Unknown
+2023-04-03,Huawei Watch,Accessory,Huawei,1,149,149,Mobile Wallet,Cairo,Egypt
+2023-08-07,FreeBuds,Accessory,Huawei,10,101,1010,Credit Card,Amman,Jordan
+2023-01-14,Infinix Earbuds,Accessory,Infinix,9,943,8487,Mobile Wallet,Riyadh,Saudi Arabia
+2023-08-15,Huawei Watch,Accessory,Huawei,3,654,1962,Cash,Alexandria,Egypt
+2023-03-01,FreeBuds,Accessory,Huawei,10,447,4470,Mobile Wallet,Giza,Unknown
+2023-01-19,iPhone 13,Mobile,Apple,5,359,1795,Mobile Wallet,Dubai,UAE
+2023-11-04,Galaxy Watch,Accessory,Samsung,9,766,6894,Cash,Giza,Unknown
+2023-09-10,iPhone 14,Mobile,Apple,1,498,498,Mobile Wallet,Beirut,Lebanon
+2023-02-27,Zero 5G,Mobile,Infinix,10,530,5300,Cash,Cairo,Egypt
+2023-02-20,Mi Band,Accessory,Xiaomi,6,434,2604,Credit Card,Dubai,UAE
+2023-06-18,Mi Band,Accessory,Xiaomi,8,577,4616,Cash,Amman,Jordan
+2023-07-21,Galaxy S21,Mobile,Samsung,10,1155,11550,Mobile Wallet,Giza,Unknown
+2023-03-10,Galaxy S21,Mobile,Samsung,8,776,6208,Cash,Dubai,UAE
+2023-12-29,Xiaomi Watch,Accessory,Xiaomi,1,513,513,Mobile Wallet,Dubai,UAE
+2024-01-01,iPhone 13,Mobile,Apple,5,873,4365,Cash,Riyadh,Saudi Arabia
+2023-10-30,Mi Band,Accessory,Xiaomi,9,539,4851,Mobile Wallet,Giza,Unknown
+2023-01-05,Xiaomi Watch,Accessory,Xiaomi,8,571,4568,Mobile Wallet,Amman,Jordan
+2023-12-26,Xiaomi Watch,Accessory,Xiaomi,6,809,4854,Mobile Wallet,Alexandria,Egypt
+2023-08-31,iPhone 14,Mobile,Apple,3,441,1323,Cash,Amman,Jordan
+2023-07-04,FreeBuds,Accessory,Huawei,9,929,8361,Cash,Beirut,Lebanon
+2023-05-19,iPhone 14,Mobile,Apple,6,303,1818,Mobile Wallet,Cairo,Egypt
+2023-02-20,Redmi Note 12,Mobile,Xiaomi,5,315,1575,Credit Card,Giza,Unknown
+2023-01-14,Galaxy S22,Mobile,Samsung,7,738,5166,Credit Card,Riyadh,Saudi Arabia
+2023-02-12,Apple Watch,Accessory,Apple,9,685,6165,Cash,Dubai,UAE
+2023-06-01,iPhone 13,Mobile,Apple,1,1090,1090,Credit Card,Amman,Jordan
+2023-12-04,Apple Watch,Accessory,Apple,1,360,360,Cash,Beirut,Lebanon
+2023-08-27,Galaxy Watch,Accessory,Samsung,5,249,1245,Credit Card,Amman,Jordan
+2023-01-06,Redmi Note 11,Mobile,Xiaomi,8,444,3552,Credit Card,Beirut,Lebanon
+2023-01-10,Galaxy Watch,Accessory,Samsung,10,820,8200,Mobile Wallet,Giza,Unknown
+2023-03-22,Redmi Note 11,Mobile,Xiaomi,4,211,844,Credit Card,Beirut,Lebanon
+2023-03-21,Redmi Note 12,Mobile,Xiaomi,10,887,8870,Credit Card,Cairo,Egypt
+2023-12-05,Infinix Earbuds,Accessory,Infinix,8,552,4416,Mobile Wallet,Giza,Unknown
+2023-04-06,Apple Watch,Accessory,Apple,6,402,2412,Mobile Wallet,Riyadh,Saudi Arabia
+2023-11-05,Redmi Note 11,Mobile,Xiaomi,10,713,7130,Mobile Wallet,Cairo,Egypt
+2023-10-09,Infinix Earbuds,Accessory,Infinix,3,1165,3495,Cash,Cairo,Egypt
+2023-07-09,Galaxy S22,Mobile,Samsung,2,840,1680,Cash,Dubai,UAE
+2023-12-14,Huawei Watch,Accessory,Huawei,8,819,6552,Cash,Alexandria,Egypt
+2023-10-16,Apple Watch,Accessory,Apple,2,836,1672,Cash,Riyadh,Saudi Arabia
+2023-03-18,Redmi Note 11,Mobile,Xiaomi,7,1074,7518,Mobile Wallet,Giza,Unknown
+2023-08-09,Redmi Note 12,Mobile,Xiaomi,1,922,922,Cash,Giza,Unknown
+2023-10-23,iPhone 14,Mobile,Apple,5,276,1380,Mobile Wallet,Dubai,UAE
+2023-04-28,Smart 6,Mobile,Infinix,9,546,4914,Credit Card,Dubai,UAE
+2023-08-13,Redmi Note 12,Mobile,Xiaomi,6,142,852,Credit Card,Giza,Unknown
+2023-05-05,Redmi Note 11,Mobile,Xiaomi,1,595,595,Credit Card,Riyadh,Saudi Arabia
+2023-11-12,iPhone 14,Mobile,Apple,1,531,531,Mobile Wallet,Beirut,Lebanon
+2023-06-03,Xiaomi Watch,Accessory,Xiaomi,7,826,5782,Mobile Wallet,Giza,Unknown
+2023-07-30,FreeBuds,Accessory,Huawei,9,995,8955,Cash,Alexandria,Egypt
+2023-06-22,Galaxy S21,Mobile,Samsung,4,157,628,Mobile Wallet,Beirut,Lebanon
+2023-07-25,Zero 5G,Mobile,Infinix,3,538,1614,Mobile Wallet,Alexandria,Egypt
+2023-06-21,AirPods Pro,Accessory,Apple,5,1051,5255,Cash,Beirut,Lebanon
+2023-03-13,FreeBuds,Accessory,Huawei,7,726,5082,Mobile Wallet,Giza,Unknown
+2023-07-01,Galaxy Watch,Accessory,Samsung,7,1131,7917,Cash,Giza,Unknown
+2023-12-02,Apple Watch,Accessory,Apple,1,531,531,Cash,Giza,Unknown
+2023-08-12,Galaxy S22,Mobile,Samsung,9,608,5472,Cash,Dubai,UAE
+2023-03-14,Infinix Earbuds,Accessory,Infinix,5,115,575,Mobile Wallet,Alexandria,Egypt
+2023-05-05,Xiaomi Watch,Accessory,Xiaomi,9,148,1332,Cash,Riyadh,Saudi Arabia
+2023-05-28,Galaxy S22,Mobile,Samsung,3,801,2403,Cash,Dubai,UAE
+2023-09-05,Note 12,Mobile,Infinix,7,315,2205,Mobile Wallet,Alexandria,Egypt
+2023-05-07,AirPods Pro,Accessory,Apple,6,488,2928,Mobile Wallet,Cairo,Egypt
+2023-02-09,Redmi Note 11,Mobile,Xiaomi,5,1170,5850,Credit Card,Amman,Jordan
+2023-05-05,Smart 6,Mobile,Infinix,8,116,928,Mobile Wallet,Amman,Jordan
+2023-10-28,iPhone 13,Mobile,Apple,4,522,2088,Cash,Amman,Jordan
+2023-12-09,Galaxy Watch,Accessory,Samsung,7,1144,8008,Credit Card,Riyadh,Saudi Arabia
+2023-03-09,Xiaomi Watch,Accessory,Xiaomi,3,836,2508,Credit Card,Cairo,Egypt
+2023-07-01,FreeBuds,Accessory,Huawei,2,512,1024,Cash,Amman,Jordan
+2023-12-08,Redmi Note 11,Mobile,Xiaomi,3,593,1779,Cash,Giza,Unknown
+2023-12-30,Galaxy Watch,Accessory,Samsung,3,1123,3369,Cash,Beirut,Lebanon
+2023-02-27,P50,Mobile,Huawei,2,742,1484,Credit Card,Alexandria,Egypt
+2023-10-22,P50,Mobile,Huawei,9,689,6201,Mobile Wallet,Riyadh,Saudi Arabia
+2023-10-08,iPhone 14,Mobile,Apple,10,549,5490,Credit Card,Giza,Unknown
+2023-11-02,iPhone 13,Mobile,Apple,6,461,2766,Mobile Wallet,Giza,Unknown
+2023-07-04,Galaxy S22,Mobile,Samsung,5,800,4000,Mobile Wallet,Alexandria,Egypt
+2023-12-26,Mate 40,Mobile,Huawei,7,137,959,Cash,Giza,Unknown
+2023-05-09,P50,Mobile,Huawei,6,309,1854,Mobile Wallet,Giza,Unknown
+2023-07-08,iPhone 14,Mobile,Apple,3,759,2277,Credit Card,Giza,Unknown
+2023-03-20,iPhone 14,Mobile,Apple,9,418,3762,Mobile Wallet,Giza,Unknown
+2023-05-13,Redmi Note 11,Mobile,Xiaomi,7,678,4746,Cash,Alexandria,Egypt
+2023-06-16,FreeBuds,Accessory,Huawei,1,1019,1019,Credit Card,Beirut,Lebanon
+2023-04-03,iPhone 13,Mobile,Apple,5,955,4775,Credit Card,Riyadh,Saudi Arabia
+2023-10-31,Note 12,Mobile,Infinix,8,964,7712,Credit Card,Amman,Jordan
+2023-09-14,Infinix Earbuds,Accessory,Infinix,5,489,2445,Mobile Wallet,Riyadh,Saudi Arabia
+2023-09-28,iPhone 13,Mobile,Apple,2,1026,2052,Mobile Wallet,Cairo,Egypt
+2023-06-24,iPhone 13,Mobile,Apple,2,1140,2280,Mobile Wallet,Alexandria,Egypt
+2023-04-27,Mi Band,Accessory,Xiaomi,5,1175,5875,Cash,Cairo,Egypt
+2023-07-21,Xiaomi Watch,Accessory,Xiaomi,6,916,5496,Credit Card,Beirut,Lebanon
+2023-04-08,Galaxy Watch,Accessory,Samsung,7,473,3311,Mobile Wallet,Alexandria,Egypt
+2023-10-18,Galaxy S21,Mobile,Samsung,10,466,4660,Cash,Dubai,UAE
+2023-03-13,Galaxy Buds,Accessory,Samsung,10,167,1670,Mobile Wallet,Dubai,UAE
+2024-01-01,Galaxy Buds,Accessory,Samsung,4,367,1468,Credit Card,Giza,Unknown
+2023-06-14,AirPods Pro,Accessory,Apple,5,1022,5110,Credit Card,Giza,Unknown
+2023-03-12,FreeBuds,Accessory,Huawei,4,393,1572,Credit Card,Beirut,Lebanon
+2023-12-27,Huawei Watch,Accessory,Huawei,5,1182,5910,Cash,Alexandria,Egypt
+2023-02-13,Huawei Watch,Accessory,Huawei,8,121,968,Credit Card,Dubai,UAE
+2023-03-18,Galaxy Buds,Accessory,Samsung,3,470,1410,Cash,Alexandria,Egypt
+2023-05-20,Redmi Note 12,Mobile,Xiaomi,2,1068,2136,Mobile Wallet,Alexandria,Egypt
+2023-12-02,Zero 5G,Mobile,Infinix,1,916,916,Mobile Wallet,Riyadh,Saudi Arabia
+2023-06-29,Galaxy S21,Mobile,Samsung,2,739,1478,Credit Card,Amman,Jordan
+2023-08-07,AirPods Pro,Accessory,Apple,7,159,1113,Mobile Wallet,Giza,Unknown
+2023-04-26,Galaxy Watch,Accessory,Samsung,4,648,2592,Credit Card,Alexandria,Egypt
+2023-05-28,Huawei Watch,Accessory,Huawei,9,745,6705,Mobile Wallet,Beirut,Lebanon
+2023-12-03,Xiaomi Watch,Accessory,Xiaomi,9,353,3177,Credit Card,Amman,Jordan
+2023-04-23,Apple Watch,Accessory,Apple,2,1063,2126,Credit Card,Dubai,UAE
+2023-10-06,Mi Band,Accessory,Xiaomi,5,726,3630,Mobile Wallet,Amman,Jordan
+2023-08-25,Galaxy Buds,Accessory,Samsung,1,446,446,Credit Card,Cairo,Egypt
+2023-10-24,Mate 40,Mobile,Huawei,9,1006,9054,Cash,Cairo,Egypt
+2023-02-10,Mate 40,Mobile,Huawei,9,1175,10575,Credit Card,Cairo,Egypt
+2023-03-11,AirPods Pro,Accessory,Apple,10,198,1980,Mobile Wallet,Cairo,Egypt
+2023-12-21,Redmi Note 12,Mobile,Xiaomi,2,257,514,Credit Card,Beirut,Lebanon
+2023-05-04,Galaxy Watch,Accessory,Samsung,9,508,4572,Credit Card,Amman,Jordan
+2023-08-12,Galaxy S21,Mobile,Samsung,6,420,2520,Mobile Wallet,Amman,Jordan
+2023-10-20,Apple Watch,Accessory,Apple,8,1181,9448,Cash,Dubai,UAE
+2023-05-06,Galaxy S21,Mobile,Samsung,1,642,642,Mobile Wallet,Amman,Jordan
+2023-09-21,Redmi Note 12,Mobile,Xiaomi,4,1038,4152,Mobile Wallet,Alexandria,Egypt
+2023-02-07,Note 12,Mobile,Infinix,5,943,4715,Mobile Wallet,Dubai,UAE
+2023-07-18,Smart 6,Mobile,Infinix,4,1111,4444,Credit Card,Riyadh,Saudi Arabia
+2023-10-09,FreeBuds,Accessory,Huawei,1,1100,1100,Cash,Beirut,Lebanon
+2023-01-14,Galaxy S22,Mobile,Samsung,8,312,2496,Cash,Amman,Jordan
+2023-11-05,Zero 5G,Mobile,Infinix,8,172,1376,Credit Card,Giza,Unknown
+2023-10-14,Mi Band,Accessory,Xiaomi,5,411,2055,Cash,Beirut,Lebanon
+2024-01-01,Redmi Note 11,Mobile,Xiaomi,1,235,235,Credit Card,Amman,Jordan
+2023-08-11,Note 12,Mobile,Infinix,2,1195,2390,Cash,Beirut,Lebanon
+2023-10-03,Mate 40,Mobile,Huawei,5,761,3805,Credit Card,Dubai,UAE
+2023-05-22,Galaxy S21,Mobile,Samsung,10,213,2130,Cash,Cairo,Egypt
+2023-04-14,iPhone 13,Mobile,Apple,3,136,408,Cash,Amman,Jordan
+2023-04-01,Smart 6,Mobile,Infinix,5,974,4870,Mobile Wallet,Beirut,Lebanon
+2023-09-03,Note 12,Mobile,Infinix,7,416,2912,Cash,Dubai,UAE
+2023-06-15,P50,Mobile,Huawei,10,296,2960,Cash,Giza,Unknown
+2023-09-17,Galaxy Buds,Accessory,Samsung,8,737,5896,Cash,Riyadh,Saudi Arabia
+2023-07-18,Galaxy S22,Mobile,Samsung,9,282,2538,Cash,Giza,Unknown
+2023-01-16,Redmi Note 12,Mobile,Xiaomi,2,104,208,Cash,Riyadh,Saudi Arabia
+2023-04-04,Huawei Watch,Accessory,Huawei,5,1129,5645,Credit Card,Cairo,Egypt
+2023-12-19,iPhone 13,Mobile,Apple,5,199,995,Mobile Wallet,Giza,Unknown
+2023-02-18,Mi Band,Accessory,Xiaomi,10,1179,11790,Cash,Riyadh,Saudi Arabia
+2023-05-08,Redmi Note 12,Mobile,Xiaomi,6,217,1302,Credit Card,Dubai,UAE
+2023-06-17,Galaxy S21,Mobile,Samsung,2,1156,2312,Mobile Wallet,Beirut,Lebanon
+2023-10-25,Smart 6,Mobile,Infinix,1,1068,1068,Cash,Riyadh,Saudi Arabia
+2023-09-08,Zero 5G,Mobile,Infinix,1,250,250,Mobile Wallet,Riyadh,Saudi Arabia
+2023-12-29,Redmi Note 11,Mobile,Xiaomi,8,810,6480,Cash,Alexandria,Egypt
+2023-10-13,Galaxy S21,Mobile,Samsung,10,1058,10580,Cash,Dubai,UAE
+2023-11-16,Smart 6,Mobile,Infinix,7,664,4648,Credit Card,Amman,Jordan
+2023-03-10,Redmi Note 11,Mobile,Xiaomi,9,120,1080,Mobile Wallet,Giza,Unknown
+2023-10-17,Mate 40,Mobile,Huawei,10,1126,11260,Credit Card,Cairo,Egypt
+2023-11-22,iPhone 13,Mobile,Apple,5,845,4225,Cash,Riyadh,Saudi Arabia
+2023-05-07,FreeBuds,Accessory,Huawei,2,632,1264,Mobile Wallet,Alexandria,Egypt
+2023-11-04,Redmi Note 12,Mobile,Xiaomi,5,643,3215,Credit Card,Dubai,UAE
+2023-03-31,Infinix Earbuds,Accessory,Infinix,6,1179,7074,Credit Card,Giza,Unknown
+2023-11-14,Huawei Watch,Accessory,Huawei,6,185,1110,Cash,Amman,Jordan
+2023-05-10,iPhone 14,Mobile,Apple,8,253,2024,Mobile Wallet,Cairo,Egypt
+2023-10-15,Galaxy S21,Mobile,Samsung,5,1093,5465,Mobile Wallet,Cairo,Egypt
+2023-12-27,Huawei Watch,Accessory,Huawei,5,453,2265,Mobile Wallet,Amman,Jordan
+2023-11-16,Infinix Earbuds,Accessory,Infinix,5,1009,5045,Credit Card,Beirut,Lebanon
+2023-07-21,Xiaomi Watch,Accessory,Xiaomi,8,846,6768,Cash,Alexandria,Egypt
+2023-02-24,AirPods Pro,Accessory,Apple,8,317,2536,Mobile Wallet,Alexandria,Egypt
+2023-02-24,Mi Band,Accessory,Xiaomi,7,1054,7378,Credit Card,Dubai,UAE
+2023-07-08,Galaxy Buds,Accessory,Samsung,9,381,3429,Mobile Wallet,Riyadh,Saudi Arabia
+2023-09-20,Zero 5G,Mobile,Infinix,3,767,2301,Credit Card,Beirut,Lebanon
+2023-06-17,Redmi Note 11,Mobile,Xiaomi,9,277,2493,Cash,Cairo,Egypt
+2023-08-21,Note 12,Mobile,Infinix,4,1127,4508,Mobile Wallet,Cairo,Egypt
+2023-04-17,Redmi Note 11,Mobile,Xiaomi,6,1104,6624,Cash,Cairo,Egypt
+2023-08-22,Galaxy Buds,Accessory,Samsung,6,504,3024,Mobile Wallet,Alexandria,Egypt
+2023-01-24,P50,Mobile,Huawei,1,145,145,Mobile Wallet,Cairo,Egypt
+2023-06-28,AirPods Pro,Accessory,Apple,3,702,2106,Cash,Riyadh,Saudi Arabia
+2023-10-19,Galaxy Buds,Accessory,Samsung,9,233,2097,Credit Card,Beirut,Lebanon
+2023-01-07,Galaxy S22,Mobile,Samsung,10,1000,10000,Credit Card,Alexandria,Egypt
+2023-03-29,Note 12,Mobile,Infinix,8,494,3952,Mobile Wallet,Alexandria,Egypt
+2023-04-05,Mi Band,Accessory,Xiaomi,3,797,2391,Cash,Amman,Jordan
+2023-02-26,Redmi Note 11,Mobile,Xiaomi,6,680,4080,Credit Card,Cairo,Egypt
+2023-03-31,Galaxy Buds,Accessory,Samsung,9,398,3582,Credit Card,Beirut,Lebanon
+2023-03-30,P50,Mobile,Huawei,2,721,1442,Credit Card,Dubai,UAE
+2023-09-07,iPhone 13,Mobile,Apple,5,805,4025,Mobile Wallet,Alexandria,Egypt
+2023-11-28,Huawei Watch,Accessory,Huawei,6,249,1494,Cash,Cairo,Egypt
+2023-02-03,iPhone 13,Mobile,Apple,10,533,5330,Mobile Wallet,Beirut,Lebanon
+2023-08-14,FreeBuds,Accessory,Huawei,6,303,1818,Credit Card,Cairo,Egypt
+2023-05-07,Mi Band,Accessory,Xiaomi,8,1016,8128,Cash,Alexandria,Egypt
+2023-04-16,Galaxy Watch,Accessory,Samsung,6,536,3216,Cash,Alexandria,Egypt
+2023-08-27,Galaxy S22,Mobile,Samsung,2,470,940,Credit Card,Dubai,UAE
+2023-04-13,Huawei Watch,Accessory,Huawei,8,720,5760,Mobile Wallet,Giza,Unknown
+2023-08-28,Infinix Earbuds,Accessory,Infinix,6,1169,7014,Mobile Wallet,Beirut,Lebanon
+2023-11-24,AirPods Pro,Accessory,Apple,9,211,1899,Mobile Wallet,Riyadh,Saudi Arabia
+2023-10-20,Galaxy S22,Mobile,Samsung,6,951,5706,Credit Card,Beirut,Lebanon
+2023-07-19,Apple Watch,Accessory,Apple,4,891,3564,Cash,Beirut,Lebanon
+2023-01-15,Redmi Note 12,Mobile,Xiaomi,5,453,2265,Credit Card,Dubai,UAE
+2023-02-07,Mi Band,Accessory,Xiaomi,2,841,1682,Cash,Dubai,UAE
+2023-02-03,Smart 6,Mobile,Infinix,2,1010,2020,Mobile Wallet,Beirut,Lebanon
+2023-07-05,Note 12,Mobile,Infinix,6,936,5616,Cash,Riyadh,Saudi Arabia
+2023-09-06,Galaxy S21,Mobile,Samsung,4,185,740,Cash,Giza,Unknown
+2023-04-25,Redmi Note 11,Mobile,Xiaomi,2,544,1088,Credit Card,Beirut,Lebanon
+2023-03-21,P50,Mobile,Huawei,6,951,5706,Mobile Wallet,Dubai,UAE
+2023-10-01,Infinix Earbuds,Accessory,Infinix,2,828,1656,Cash,Amman,Jordan
+2023-08-23,Mate 40,Mobile,Huawei,3,636,1908,Mobile Wallet,Alexandria,Egypt
+2023-02-15,Mi Band,Accessory,Xiaomi,4,1107,4428,Cash,Amman,Jordan
+2023-03-18,Redmi Note 11,Mobile,Xiaomi,1,491,491,Credit Card,Alexandria,Egypt
+2023-03-27,Infinix Earbuds,Accessory,Infinix,9,258,2322,Mobile Wallet,Cairo,Egypt
+2023-08-14,Galaxy Watch,Accessory,Samsung,10,1146,11460,Credit Card,Cairo,Egypt
+2023-01-13,P50,Mobile,Huawei,8,455,3640,Cash,Riyadh,Saudi Arabia
+2023-06-11,Galaxy Watch,Accessory,Samsung,2,640,1280,Credit Card,Alexandria,Egypt
+2023-05-01,Galaxy Watch,Accessory,Samsung,10,1048,10480,Credit Card,Cairo,Egypt
+2023-05-13,Galaxy S21,Mobile,Samsung,1,332,332,Mobile Wallet,Riyadh,Saudi Arabia
+2023-02-25,AirPods Pro,Accessory,Apple,1,605,605,Cash,Cairo,Egypt
+2023-04-06,Galaxy Buds,Accessory,Samsung,4,1160,4640,Cash,Amman,Jordan
+2023-06-25,P50,Mobile,Huawei,2,1151,2302,Credit Card,Beirut,Lebanon
+2023-04-19,P50,Mobile,Huawei,7,662,4634,Cash,Giza,Unknown
+2023-10-27,Huawei Watch,Accessory,Huawei,8,352,2816,Cash,Dubai,UAE
+2023-06-11,Zero 5G,Mobile,Infinix,8,1006,8048,Cash,Alexandria,Egypt
+2023-07-29,AirPods Pro,Accessory,Apple,8,968,7744,Credit Card,Riyadh,Saudi Arabia
+2023-08-02,Redmi Note 12,Mobile,Xiaomi,6,479,2874,Credit Card,Dubai,UAE
+2023-01-11,Mate 40,Mobile,Huawei,2,176,352,Cash,Dubai,UAE
+2023-04-09,P50,Mobile,Huawei,9,736,6624,Mobile Wallet,Giza,Unknown
+2023-08-22,FreeBuds,Accessory,Huawei,6,1001,6006,Cash,Amman,Jordan
+2023-02-11,Zero 5G,Mobile,Infinix,2,640,1280,Mobile Wallet,Giza,Unknown
+2023-09-20,P50,Mobile,Huawei,9,254,2286,Mobile Wallet,Amman,Jordan
+2023-09-14,iPhone 14,Mobile,Apple,10,434,4340,Mobile Wallet,Riyadh,Saudi Arabia
+2023-03-20,Note 12,Mobile,Infinix,1,907,907,Cash,Cairo,Egypt
+2023-07-22,P50,Mobile,Huawei,4,440,1760,Credit Card,Alexandria,Egypt
+2023-06-18,iPhone 13,Mobile,Apple,9,885,7965,Credit Card,Alexandria,Egypt
+2023-05-29,Galaxy S21,Mobile,Samsung,2,645,1290,Cash,Alexandria,Egypt
+2023-06-22,iPhone 14,Mobile,Apple,7,974,6818,Cash,Dubai,UAE
+2023-08-12,Infinix Earbuds,Accessory,Infinix,7,637,4459,Cash,Amman,Jordan
+2023-06-07,Galaxy Buds,Accessory,Samsung,5,257,1285,Mobile Wallet,Cairo,Egypt
+2023-01-10,Galaxy S22,Mobile,Samsung,4,1008,4032,Credit Card,Giza,Unknown
+2023-11-26,Galaxy S21,Mobile,Samsung,1,330,330,Cash,Dubai,UAE
+2023-07-30,Note 12,Mobile,Infinix,3,500,1500,Credit Card,Alexandria,Egypt
+2023-09-29,Huawei Watch,Accessory,Huawei,2,192,384,Cash,Beirut,Lebanon
+2023-02-07,Galaxy Watch,Accessory,Samsung,7,1188,8316,Credit Card,Beirut,Lebanon
+2023-01-27,Mi Band,Accessory,Xiaomi,2,137,274,Mobile Wallet,Riyadh,Saudi Arabia
+2023-06-07,Galaxy S22,Mobile,Samsung,9,452,4068,Credit Card,Giza,Unknown
+2023-09-12,Redmi Note 12,Mobile,Xiaomi,1,744,744,Cash,Beirut,Lebanon
+2023-09-05,AirPods Pro,Accessory,Apple,9,115,1035,Mobile Wallet,Amman,Jordan
+2023-07-28,Galaxy Buds,Accessory,Samsung,1,518,518,Credit Card,Alexandria,Egypt
+2023-08-31,Mate 40,Mobile,Huawei,4,130,520,Credit Card,Alexandria,Egypt
+2023-10-24,Mate 40,Mobile,Huawei,9,495,4455,Credit Card,Giza,Unknown
+2023-08-25,Galaxy S22,Mobile,Samsung,5,893,4465,Cash,Beirut,Lebanon
+2023-08-22,Galaxy S22,Mobile,Samsung,3,462,1386,Cash,Amman,Jordan
+2023-09-29,AirPods Pro,Accessory,Apple,4,967,3868,Credit Card,Giza,Unknown
+2023-01-08,Redmi Note 11,Mobile,Xiaomi,1,1146,1146,Credit Card,Riyadh,Saudi Arabia
+2023-02-08,Xiaomi Watch,Accessory,Xiaomi,8,194,1552,Mobile Wallet,Riyadh,Saudi Arabia
+2023-03-28,Apple Watch,Accessory,Apple,10,779,7790,Cash,Riyadh,Saudi Arabia
+2023-06-20,Zero 5G,Mobile,Infinix,10,763,7630,Credit Card,Dubai,UAE
+2023-02-08,Infinix Earbuds,Accessory,Infinix,2,463,926,Mobile Wallet,Dubai,UAE
+2023-12-17,Note 12,Mobile,Infinix,5,334,1670,Cash,Beirut,Lebanon
+2023-04-13,Zero 5G,Mobile,Infinix,2,193,386,Mobile Wallet,Alexandria,Egypt
+2023-11-12,Galaxy S22,Mobile,Samsung,9,1105,9945,Credit Card,Riyadh,Saudi Arabia
+2023-03-10,Zero 5G,Mobile,Infinix,5,790,3950,Mobile Wallet,Giza,Unknown
+2023-10-26,Mi Band,Accessory,Xiaomi,9,872,7848,Mobile Wallet,Amman,Jordan
+2023-04-24,Galaxy S22,Mobile,Samsung,4,1127,4508,Mobile Wallet,Dubai,UAE
+2023-10-22,Redmi Note 12,Mobile,Xiaomi,9,886,7974,Mobile Wallet,Dubai,UAE
+2023-04-30,Huawei Watch,Accessory,Huawei,9,979,8811,Cash,Amman,Jordan
+2023-01-19,Galaxy Buds,Accessory,Samsung,8,1060,8480,Credit Card,Alexandria,Egypt
+2023-12-06,iPhone 13,Mobile,Apple,2,895,1790,Mobile Wallet,Amman,Jordan
+2023-07-25,iPhone 14,Mobile,Apple,6,757,4542,Mobile Wallet,Cairo,Egypt
+2023-06-04,Smart 6,Mobile,Infinix,3,149,447,Mobile Wallet,Alexandria,Egypt
+2023-08-10,Smart 6,Mobile,Infinix,4,289,1156,Cash,Alexandria,Egypt
+2023-07-21,Mate 40,Mobile,Huawei,9,503,4527,Cash,Beirut,Lebanon
+2023-01-25,AirPods Pro,Accessory,Apple,3,931,2793,Cash,Amman,Jordan
+2023-02-11,Zero 5G,Mobile,Infinix,5,683,3415,Credit Card,Beirut,Lebanon
+2023-06-12,Xiaomi Watch,Accessory,Xiaomi,3,126,378,Credit Card,Alexandria,Egypt
+2023-11-08,iPhone 14,Mobile,Apple,1,582,582,Mobile Wallet,Amman,Jordan
+2023-10-28,Infinix Earbuds,Accessory,Infinix,3,105,315,Credit Card,Riyadh,Saudi Arabia
+2023-11-08,Zero 5G,Mobile,Infinix,7,317,2219,Mobile Wallet,Cairo,Egypt
+2023-05-06,Galaxy S22,Mobile,Samsung,5,730,3650,Cash,Riyadh,Saudi Arabia
+2023-08-12,Huawei Watch,Accessory,Huawei,9,862,7758,Credit Card,Dubai,UAE
+2023-10-18,iPhone 13,Mobile,Apple,1,215,215,Mobile Wallet,Beirut,Lebanon
+2023-08-03,P50,Mobile,Huawei,8,589,4712,Mobile Wallet,Giza,Unknown
+2023-11-06,Galaxy Buds,Accessory,Samsung,4,799,3196,Cash,Alexandria,Egypt
+2023-04-01,Galaxy S21,Mobile,Samsung,1,779,779,Mobile Wallet,Amman,Jordan
+2023-07-31,Mate 40,Mobile,Huawei,9,1014,9126,Credit Card,Alexandria,Egypt
+2023-02-10,Note 12,Mobile,Infinix,4,686,2744,Cash,Cairo,Egypt
+2023-05-23,Redmi Note 12,Mobile,Xiaomi,2,622,1244,Credit Card,Riyadh,Saudi Arabia
+2023-03-03,Mate 40,Mobile,Huawei,1,150,150,Credit Card,Amman,Jordan
+2023-06-15,Note 12,Mobile,Infinix,6,464,2784,Mobile Wallet,Giza,Unknown
+2023-06-18,Galaxy S21,Mobile,Samsung,3,565,1695,Cash,Beirut,Lebanon
+2023-04-28,FreeBuds,Accessory,Huawei,1,159,159,Credit Card,Alexandria,Egypt
+2023-07-31,Mi Band,Accessory,Xiaomi,8,113,904,Credit Card,Beirut,Lebanon
+2023-05-17,Zero 5G,Mobile,Infinix,10,371,3710,Cash,Riyadh,Saudi Arabia
+2023-09-09,Redmi Note 12,Mobile,Xiaomi,1,903,903,Cash,Dubai,UAE
+2023-10-18,Galaxy Watch,Accessory,Samsung,8,995,7960,Credit Card,Giza,Unknown
+2023-02-13,Smart 6,Mobile,Infinix,7,940,6580,Mobile Wallet,Amman,Jordan
+2023-01-20,Mate 40,Mobile,Huawei,9,1060,9540,Mobile Wallet,Alexandria,Egypt
+2023-02-09,Galaxy Buds,Accessory,Samsung,6,468,2808,Mobile Wallet,Dubai,UAE
+2023-08-25,Galaxy S21,Mobile,Samsung,6,736,4416,Cash,Dubai,UAE
+2023-10-20,Apple Watch,Accessory,Apple,7,500,3500,Credit Card,Beirut,Lebanon
+2023-12-02,Mi Band,Accessory,Xiaomi,9,625,5625,Cash,Cairo,Egypt
+2023-07-26,iPhone 13,Mobile,Apple,2,727,1454,Mobile Wallet,Cairo,Egypt
+2023-08-26,Apple Watch,Accessory,Apple,9,561,5049,Mobile Wallet,Amman,Jordan
+2023-03-07,Redmi Note 11,Mobile,Xiaomi,6,940,5640,Credit Card,Cairo,Egypt
+2023-12-25,Huawei Watch,Accessory,Huawei,9,318,2862,Cash,Dubai,UAE
+2023-07-27,Smart 6,Mobile,Infinix,5,715,3575,Credit Card,Cairo,Egypt
+2023-05-19,Apple Watch,Accessory,Apple,10,437,4370,Mobile Wallet,Beirut,Lebanon
+2023-01-10,Redmi Note 12,Mobile,Xiaomi,4,598,2392,Cash,Beirut,Lebanon
+2023-06-05,Redmi Note 12,Mobile,Xiaomi,8,1108,8864,Mobile Wallet,Riyadh,Saudi Arabia
+2023-07-17,Smart 6,Mobile,Infinix,10,305,3050,Cash,Cairo,Egypt
+2023-05-01,Redmi Note 11,Mobile,Xiaomi,7,673,4711,Credit Card,Beirut,Lebanon
+2023-04-28,FreeBuds,Accessory,Huawei,1,978,978,Cash,Amman,Jordan
+2023-09-17,Infinix Earbuds,Accessory,Infinix,5,827,4135,Mobile Wallet,Riyadh,Saudi Arabia
+2023-02-04,Redmi Note 11,Mobile,Xiaomi,7,1078,7546,Credit Card,Cairo,Egypt
+2023-08-15,FreeBuds,Accessory,Huawei,5,459,2295,Cash,Alexandria,Egypt
+2023-07-30,Mi Band,Accessory,Xiaomi,2,1028,2056,Cash,Giza,Unknown
+2023-07-07,Note 12,Mobile,Infinix,1,385,385,Credit Card,Alexandria,Egypt
+2023-05-20,P50,Mobile,Huawei,7,1037,7259,Mobile Wallet,Amman,Jordan
+2023-07-09,Xiaomi Watch,Accessory,Xiaomi,9,309,2781,Cash,Alexandria,Egypt
+2023-07-29,Xiaomi Watch,Accessory,Xiaomi,8,203,1624,Credit Card,Dubai,UAE
+2023-07-08,Redmi Note 11,Mobile,Xiaomi,3,330,990,Cash,Amman,Jordan
+2023-04-21,Zero 5G,Mobile,Infinix,1,454,454,Mobile Wallet,Alexandria,Egypt
+2023-05-02,Huawei Watch,Accessory,Huawei,4,250,1000,Cash,Amman,Jordan
+2023-06-13,Xiaomi Watch,Accessory,Xiaomi,6,544,3264,Mobile Wallet,Alexandria,Egypt
+2023-01-16,Apple Watch,Accessory,Apple,4,1179,4716,Mobile Wallet,Dubai,UAE
+2023-07-21,Smart 6,Mobile,Infinix,7,424,2968,Credit Card,Alexandria,Egypt
+2023-12-30,iPhone 14,Mobile,Apple,9,327,2943,Credit Card,Amman,Jordan
+2023-02-22,Apple Watch,Accessory,Apple,10,932,9320,Mobile Wallet,Riyadh,Saudi Arabia
+2023-05-27,Galaxy Watch,Accessory,Samsung,7,397,2779,Cash,Amman,Jordan
+2023-07-14,P50,Mobile,Huawei,2,979,1958,Credit Card,Giza,Unknown
+2023-03-14,Redmi Note 11,Mobile,Xiaomi,4,1009,4036,Mobile Wallet,Dubai,UAE
+2023-08-30,AirPods Pro,Accessory,Apple,1,765,765,Mobile Wallet,Beirut,Lebanon
+2023-11-18,Galaxy S22,Mobile,Samsung,1,1129,1129,Credit Card,Beirut,Lebanon
+2023-02-19,Smart 6,Mobile,Infinix,1,157,157,Credit Card,Alexandria,Egypt
+2023-01-06,Redmi Note 11,Mobile,Xiaomi,4,1130,4520,Credit Card,Dubai,UAE
+2023-01-11,Mi Band,Accessory,Xiaomi,5,241,1205,Credit Card,Beirut,Lebanon
+2023-07-24,Galaxy Buds,Accessory,Samsung,8,612,4896,Mobile Wallet,Alexandria,Egypt
+2023-07-07,Note 12,Mobile,Infinix,6,1129,6774,Credit Card,Beirut,Lebanon
+2023-09-27,iPhone 14,Mobile,Apple,7,203,1421,Cash,Cairo,Egypt
+2023-04-03,P50,Mobile,Huawei,4,103,412,Mobile Wallet,Giza,Unknown
+2023-09-06,Huawei Watch,Accessory,Huawei,8,432,3456,Credit Card,Beirut,Lebanon
+2023-11-16,P50,Mobile,Huawei,2,450,900,Cash,Riyadh,Saudi Arabia
+2023-07-30,Galaxy Watch,Accessory,Samsung,5,871,4355,Cash,Alexandria,Egypt
+2023-09-05,Huawei Watch,Accessory,Huawei,5,703,3515,Cash,Giza,Unknown
+2023-05-25,Galaxy S21,Mobile,Samsung,2,517,1034,Credit Card,Cairo,Egypt
+2023-08-24,iPhone 13,Mobile,Apple,9,864,7776,Mobile Wallet,Amman,Jordan
+2023-05-26,Smart 6,Mobile,Infinix,2,298,596,Cash,Alexandria,Egypt
+2023-12-10,Galaxy Buds,Accessory,Samsung,9,877,7893,Cash,Cairo,Egypt
+2023-06-27,iPhone 14,Mobile,Apple,5,610,3050,Cash,Amman,Jordan
+2023-01-18,Redmi Note 12,Mobile,Xiaomi,4,661,2644,Mobile Wallet,Giza,Unknown
+2023-08-19,Infinix Earbuds,Accessory,Infinix,8,454,3632,Credit Card,Cairo,Egypt
+2023-03-14,FreeBuds,Accessory,Huawei,6,722,4332,Cash,Giza,Unknown
+2023-02-28,Mate 40,Mobile,Huawei,3,751,2253,Cash,Riyadh,Saudi Arabia
+2023-09-15,AirPods Pro,Accessory,Apple,3,342,1026,Mobile Wallet,Dubai,UAE
+2023-07-27,Redmi Note 11,Mobile,Xiaomi,5,1156,5780,Cash,Riyadh,Saudi Arabia
+2023-04-27,AirPods Pro,Accessory,Apple,9,505,4545,Credit Card,Alexandria,Egypt
+2023-02-25,Smart 6,Mobile,Infinix,10,847,8470,Mobile Wallet,Beirut,Lebanon
+2023-12-13,Apple Watch,Accessory,Apple,7,353,2471,Credit Card,Riyadh,Saudi Arabia
+2023-12-03,Mate 40,Mobile,Huawei,6,274,1644,Mobile Wallet,Cairo,Egypt
+2023-11-01,Galaxy S22,Mobile,Samsung,4,1173,4692,Cash,Amman,Jordan
+2023-04-19,Xiaomi Watch,Accessory,Xiaomi,10,928,9280,Credit Card,Alexandria,Egypt
+2023-05-01,AirPods Pro,Accessory,Apple,1,507,507,Credit Card,Dubai,UAE
+2023-07-07,Infinix Earbuds,Accessory,Infinix,3,411,1233,Mobile Wallet,Alexandria,Egypt
+2023-12-09,P50,Mobile,Huawei,2,534,1068,Cash,Cairo,Egypt
+2023-03-26,Zero 5G,Mobile,Infinix,3,577,1731,Mobile Wallet,Beirut,Lebanon
+2023-12-19,iPhone 13,Mobile,Apple,5,917,4585,Credit Card,Amman,Jordan
+2023-07-21,Apple Watch,Accessory,Apple,10,1174,11740,Cash,Giza,Unknown
+2023-01-15,Galaxy S22,Mobile,Samsung,5,734,3670,Mobile Wallet,Cairo,Egypt
+2023-10-03,Galaxy Watch,Accessory,Samsung,10,502,5020,Credit Card,Riyadh,Saudi Arabia
+2023-07-16,Xiaomi Watch,Accessory,Xiaomi,5,564,2820,Mobile Wallet,Beirut,Lebanon
+2023-08-24,Zero 5G,Mobile,Infinix,3,1164,3492,Cash,Alexandria,Egypt
+2023-03-10,Xiaomi Watch,Accessory,Xiaomi,8,410,3280,Cash,Dubai,UAE
+2023-06-15,Smart 6,Mobile,Infinix,5,972,4860,Mobile Wallet,Amman,Jordan
+2023-08-29,Zero 5G,Mobile,Infinix,8,1130,9040,Cash,Alexandria,Egypt
+2023-08-17,Xiaomi Watch,Accessory,Xiaomi,9,874,7866,Mobile Wallet,Beirut,Lebanon
+2023-09-29,iPhone 13,Mobile,Apple,5,120,600,Credit Card,Beirut,Lebanon
+2023-09-26,Zero 5G,Mobile,Infinix,2,141,282,Credit Card,Cairo,Egypt
+2023-04-09,Redmi Note 11,Mobile,Xiaomi,9,311,2799,Mobile Wallet,Dubai,UAE
+2023-01-22,Xiaomi Watch,Accessory,Xiaomi,6,636,3816,Credit Card,Alexandria,Egypt
+2023-05-30,Mi Band,Accessory,Xiaomi,7,398,2786,Mobile Wallet,Cairo,Egypt
+2023-01-22,Apple Watch,Accessory,Apple,5,941,4705,Mobile Wallet,Cairo,Egypt
+2023-07-02,Zero 5G,Mobile,Infinix,4,1071,4284,Mobile Wallet,Riyadh,Saudi Arabia
+2023-01-17,AirPods Pro,Accessory,Apple,5,968,4840,Mobile Wallet,Amman,Jordan
+2023-07-11,P50,Mobile,Huawei,3,887,2661,Credit Card,Giza,Unknown
+2023-08-22,Huawei Watch,Accessory,Huawei,6,838,5028,Cash,Alexandria,Egypt
+2023-04-26,Redmi Note 12,Mobile,Xiaomi,10,849,8490,Mobile Wallet,Amman,Jordan
+2023-07-04,Mi Band,Accessory,Xiaomi,10,638,6380,Cash,Beirut,Lebanon
+2023-10-24,Galaxy S21,Mobile,Samsung,8,152,1216,Credit Card,Riyadh,Saudi Arabia
+2023-05-06,AirPods Pro,Accessory,Apple,1,866,866,Cash,Giza,Unknown
+2023-02-05,iPhone 13,Mobile,Apple,6,1008,6048,Mobile Wallet,Amman,Jordan
+2023-02-25,iPhone 14,Mobile,Apple,3,398,1194,Cash,Riyadh,Saudi Arabia
+2023-03-27,Mate 40,Mobile,Huawei,10,679,6790,Mobile Wallet,Cairo,Egypt
+2023-09-04,P50,Mobile,Huawei,9,120,1080,Cash,Giza,Unknown
+2023-04-10,Galaxy Buds,Accessory,Samsung,10,361,3610,Credit Card,Cairo,Egypt
+2023-06-20,Smart 6,Mobile,Infinix,5,442,2210,Credit Card,Cairo,Egypt
+2023-11-16,Redmi Note 11,Mobile,Xiaomi,7,1168,8176,Mobile Wallet,Alexandria,Egypt
+2023-09-14,Mi Band,Accessory,Xiaomi,6,502,3012,Credit Card,Amman,Jordan
+2023-10-25,Galaxy S22,Mobile,Samsung,2,658,1316,Mobile Wallet,Giza,Unknown
+2023-08-09,Zero 5G,Mobile,Infinix,8,695,5560,Credit Card,Amman,Jordan
+2023-01-29,Redmi Note 12,Mobile,Xiaomi,4,426,1704,Credit Card,Cairo,Egypt
+2023-04-08,Redmi Note 12,Mobile,Xiaomi,8,1162,9296,Cash,Alexandria,Egypt
+2023-10-26,Galaxy S22,Mobile,Samsung,4,1184,4736,Cash,Riyadh,Saudi Arabia
+2023-05-05,Apple Watch,Accessory,Apple,4,197,788,Credit Card,Beirut,Lebanon
+2023-09-29,Zero 5G,Mobile,Infinix,5,534,2670,Mobile Wallet,Beirut,Lebanon
+2023-01-19,Redmi Note 12,Mobile,Xiaomi,3,819,2457,Cash,Cairo,Egypt
+2023-12-27,Mate 40,Mobile,Huawei,3,1079,3237,Mobile Wallet,Alexandria,Egypt
+2023-02-21,AirPods Pro,Accessory,Apple,10,707,7070,Mobile Wallet,Riyadh,Saudi Arabia
+2023-10-17,Apple Watch,Accessory,Apple,8,846,6768,Cash,Amman,Jordan
+2023-05-04,Galaxy S22,Mobile,Samsung,3,1090,3270,Cash,Amman,Jordan
+2023-09-02,Galaxy Watch,Accessory,Samsung,1,188,188,Mobile Wallet,Giza,Unknown
+2023-08-03,AirPods Pro,Accessory,Apple,3,281,843,Credit Card,Giza,Unknown
+2023-07-13,Mi Band,Accessory,Xiaomi,4,1122,4488,Credit Card,Amman,Jordan
+2023-01-13,AirPods Pro,Accessory,Apple,9,1150,10350,Mobile Wallet,Amman,Jordan
+2023-09-21,Redmi Note 12,Mobile,Xiaomi,9,702,6318,Credit Card,Cairo,Egypt
+2023-07-28,Galaxy S21,Mobile,Samsung,7,664,4648,Cash,Giza,Unknown
+2023-11-16,Huawei Watch,Accessory,Huawei,7,140,980,Cash,Dubai,UAE
+2023-10-31,FreeBuds,Accessory,Huawei,9,130,1170,Cash,Beirut,Lebanon
+2023-02-19,Redmi Note 12,Mobile,Xiaomi,2,770,1540,Credit Card,Giza,Unknown
+2023-08-07,Galaxy S22,Mobile,Samsung,8,525,4200,Mobile Wallet,Alexandria,Egypt
+2023-12-02,Infinix Earbuds,Accessory,Infinix,8,941,7528,Credit Card,Alexandria,Egypt
+2023-11-23,Mate 40,Mobile,Huawei,7,763,5341,Cash,Riyadh,Saudi Arabia
+2023-04-13,Xiaomi Watch,Accessory,Xiaomi,9,124,1116,Credit Card,Beirut,Lebanon
+2023-06-21,iPhone 14,Mobile,Apple,1,945,945,Credit Card,Giza,Unknown
+2023-07-29,Redmi Note 11,Mobile,Xiaomi,2,847,1694,Mobile Wallet,Amman,Jordan
+2023-05-14,Galaxy Watch,Accessory,Samsung,8,689,5512,Mobile Wallet,Dubai,UAE
+2023-03-08,Infinix Earbuds,Accessory,Infinix,9,476,4284,Mobile Wallet,Amman,Jordan
+2023-05-29,iPhone 13,Mobile,Apple,3,387,1161,Cash,Giza,Unknown
+2023-02-13,AirPods Pro,Accessory,Apple,10,694,6940,Mobile Wallet,Beirut,Lebanon
+2023-12-10,Apple Watch,Accessory,Apple,4,315,1260,Cash,Cairo,Egypt
+2023-07-12,FreeBuds,Accessory,Huawei,10,1163,11630,Mobile Wallet,Amman,Jordan
+2023-01-10,iPhone 13,Mobile,Apple,1,776,776,Mobile Wallet,Cairo,Egypt
+2023-10-08,Note 12,Mobile,Infinix,8,730,5840,Credit Card,Giza,Unknown
+2023-06-22,Galaxy Watch,Accessory,Samsung,9,716,6444,Mobile Wallet,Giza,Unknown
+2023-11-18,Xiaomi Watch,Accessory,Xiaomi,3,860,2580,Credit Card,Dubai,UAE
+2023-01-24,Zero 5G,Mobile,Infinix,2,809,1618,Cash,Dubai,UAE
+2023-05-16,Zero 5G,Mobile,Infinix,8,354,2832,Cash,Cairo,Egypt
+2023-03-31,FreeBuds,Accessory,Huawei,4,1166,4664,Mobile Wallet,Riyadh,Saudi Arabia
+2023-10-29,Galaxy Buds,Accessory,Samsung,6,1008,6048,Credit Card,Beirut,Lebanon
+2023-05-04,Galaxy Watch,Accessory,Samsung,4,217,868,Mobile Wallet,Giza,Unknown
+2023-08-22,Galaxy Buds,Accessory,Samsung,3,371,1113,Cash,Cairo,Egypt
+2023-12-28,iPhone 14,Mobile,Apple,2,675,1350,Mobile Wallet,Alexandria,Egypt
+2023-11-07,Galaxy Buds,Accessory,Samsung,5,1006,5030,Credit Card,Alexandria,Egypt
+2023-12-29,iPhone 13,Mobile,Apple,7,197,1379,Cash,Cairo,Egypt
+2023-04-28,Zero 5G,Mobile,Infinix,4,1111,4444,Cash,Dubai,UAE
+2023-05-28,Smart 6,Mobile,Infinix,5,803,4015,Cash,Cairo,Egypt
+2023-04-23,P50,Mobile,Huawei,3,105,315,Cash,Dubai,UAE
+2023-09-22,AirPods Pro,Accessory,Apple,6,427,2562,Credit Card,Amman,Jordan
+2023-09-08,Galaxy Buds,Accessory,Samsung,5,1189,5945,Cash,Amman,Jordan
+2023-09-29,Redmi Note 11,Mobile,Xiaomi,2,682,1364,Mobile Wallet,Giza,Unknown
+2023-02-05,FreeBuds,Accessory,Huawei,4,804,3216,Mobile Wallet,Amman,Jordan
+2023-07-31,Mi Band,Accessory,Xiaomi,8,698,5584,Cash,Beirut,Lebanon
+2023-02-07,iPhone 13,Mobile,Apple,4,707,2828,Cash,Riyadh,Saudi Arabia
+2023-08-03,Zero 5G,Mobile,Infinix,5,634,3170,Mobile Wallet,Giza,Unknown
+2023-02-03,AirPods Pro,Accessory,Apple,10,885,8850,Mobile Wallet,Amman,Jordan
+2023-05-04,FreeBuds,Accessory,Huawei,10,196,1960,Credit Card,Dubai,UAE
+2023-01-03,Galaxy Watch,Accessory,Samsung,7,615,4305,Credit Card,Beirut,Lebanon
+2023-01-02,Redmi Note 12,Mobile,Xiaomi,1,110,110,Credit Card,Amman,Jordan
+2023-05-07,Redmi Note 12,Mobile,Xiaomi,7,433,3031,Cash,Dubai,UAE
+2023-01-16,Infinix Earbuds,Accessory,Infinix,7,266,1862,Cash,Giza,Unknown
+2023-02-28,Xiaomi Watch,Accessory,Xiaomi,8,659,5272,Cash,Dubai,UAE
+2023-10-02,P50,Mobile,Huawei,5,960,4800,Cash,Amman,Jordan
+2023-03-08,AirPods Pro,Accessory,Apple,9,990,8910,Mobile Wallet,Dubai,UAE
+2023-08-01,Galaxy Buds,Accessory,Samsung,10,615,6150,Cash,Beirut,Lebanon
+2023-05-14,Redmi Note 12,Mobile,Xiaomi,9,869,7821,Credit Card,Amman,Jordan
+2023-03-03,Note 12,Mobile,Infinix,3,929,2787,Cash,Beirut,Lebanon
+2023-11-03,Xiaomi Watch,Accessory,Xiaomi,1,102,102,Cash,Cairo,Egypt
+2023-11-15,FreeBuds,Accessory,Huawei,4,158,632,Cash,Riyadh,Saudi Arabia
+2023-04-29,Redmi Note 12,Mobile,Xiaomi,8,246,1968,Credit Card,Riyadh,Saudi Arabia
+2023-03-24,Apple Watch,Accessory,Apple,4,335,1340,Credit Card,Giza,Unknown
+2023-10-08,Note 12,Mobile,Infinix,7,837,5859,Cash,Dubai,UAE
+2023-02-21,Redmi Note 11,Mobile,Xiaomi,8,916,7328,Mobile Wallet,Amman,Jordan
+2023-11-21,Galaxy Watch,Accessory,Samsung,9,481,4329,Mobile Wallet,Dubai,UAE
+2023-02-25,Galaxy Watch,Accessory,Samsung,10,999,9990,Credit Card,Cairo,Egypt
+2023-05-17,Xiaomi Watch,Accessory,Xiaomi,5,230,1150,Cash,Cairo,Egypt
+2023-04-21,iPhone 14,Mobile,Apple,1,408,408,Mobile Wallet,Giza,Unknown
+2023-02-08,Note 12,Mobile,Infinix,9,1031,9279,Credit Card,Alexandria,Egypt
+2023-11-13,Apple Watch,Accessory,Apple,9,775,6975,Cash,Cairo,Egypt
+2023-11-03,Xiaomi Watch,Accessory,Xiaomi,10,496,4960,Mobile Wallet,Cairo,Egypt
+2023-10-17,iPhone 14,Mobile,Apple,1,939,939,Credit Card,Beirut,Lebanon
+2023-10-16,iPhone 13,Mobile,Apple,3,944,2832,Mobile Wallet,Dubai,UAE
+2023-08-25,Mi Band,Accessory,Xiaomi,7,753,5271,Mobile Wallet,Giza,Unknown
+2023-06-16,Galaxy Watch,Accessory,Samsung,7,1059,7413,Cash,Amman,Jordan
+2023-11-11,Galaxy Watch,Accessory,Samsung,10,902,9020,Credit Card,Dubai,UAE
+2023-12-13,Mi Band,Accessory,Xiaomi,10,692,6920,Credit Card,Giza,Unknown
+2023-03-02,Galaxy S22,Mobile,Samsung,4,740,2960,Mobile Wallet,Cairo,Egypt
+2023-04-12,Redmi Note 11,Mobile,Xiaomi,5,935,4675,Cash,Amman,Jordan
+2023-10-14,Xiaomi Watch,Accessory,Xiaomi,10,1050,10500,Cash,Dubai,UAE
+2023-08-14,Galaxy S22,Mobile,Samsung,8,824,6592,Cash,Dubai,UAE
+2023-12-19,FreeBuds,Accessory,Huawei,9,249,2241,Cash,Dubai,UAE
+2023-05-17,Huawei Watch,Accessory,Huawei,4,1012,4048,Cash,Giza,Unknown
+2023-06-07,Infinix Earbuds,Accessory,Infinix,8,806,6448,Credit Card,Riyadh,Saudi Arabia
+2023-09-05,Redmi Note 12,Mobile,Xiaomi,7,829,5803,Credit Card,Giza,Unknown
+2023-11-18,Galaxy Buds,Accessory,Samsung,2,172,344,Mobile Wallet,Amman,Jordan
+2023-03-09,Apple Watch,Accessory,Apple,4,513,2052,Mobile Wallet,Giza,Unknown
+2023-04-10,Galaxy Buds,Accessory,Samsung,8,580,4640,Credit Card,Beirut,Lebanon
+2023-08-01,Mi Band,Accessory,Xiaomi,3,908,2724,Mobile Wallet,Cairo,Egypt
+2024-01-01,Zero 5G,Mobile,Infinix,7,996,6972,Cash,Giza,Unknown
+2023-09-24,Huawei Watch,Accessory,Huawei,10,734,7340,Mobile Wallet,Amman,Jordan
+2023-09-28,Zero 5G,Mobile,Infinix,5,235,1175,Cash,Riyadh,Saudi Arabia
+2023-01-12,Infinix Earbuds,Accessory,Infinix,9,288,2592,Mobile Wallet,Amman,Jordan
+2023-03-17,Mate 40,Mobile,Huawei,2,1192,2384,Cash,Cairo,Egypt
+2023-03-20,AirPods Pro,Accessory,Apple,7,687,4809,Credit Card,Amman,Jordan
+2023-06-25,Smart 6,Mobile,Infinix,6,270,1620,Mobile Wallet,Riyadh,Saudi Arabia
+2023-12-24,Mate 40,Mobile,Huawei,8,852,6816,Mobile Wallet,Giza,Unknown
+2023-09-01,Note 12,Mobile,Infinix,5,371,1855,Mobile Wallet,Beirut,Lebanon
+2023-08-26,Huawei Watch,Accessory,Huawei,8,1117,8936,Mobile Wallet,Cairo,Egypt
+2023-04-04,Apple Watch,Accessory,Apple,7,104,728,Mobile Wallet,Giza,Unknown
+2023-12-04,Redmi Note 12,Mobile,Xiaomi,5,319,1595,Mobile Wallet,Beirut,Lebanon
+2023-04-30,iPhone 13,Mobile,Apple,1,1170,1170,Credit Card,Dubai,UAE
+2023-03-26,Apple Watch,Accessory,Apple,8,963,7704,Cash,Beirut,Lebanon
+2023-10-17,Smart 6,Mobile,Infinix,8,887,7096,Cash,Amman,Jordan
+2023-01-19,Galaxy Watch,Accessory,Samsung,8,651,5208,Cash,Dubai,UAE
+2023-03-24,iPhone 14,Mobile,Apple,1,877,877,Credit Card,Amman,Jordan
+2023-01-05,iPhone 13,Mobile,Apple,8,687,5496,Credit Card,Cairo,Egypt
+2023-07-25,Redmi Note 11,Mobile,Xiaomi,2,1087,2174,Cash,Cairo,Egypt
+2023-02-28,iPhone 13,Mobile,Apple,8,335,2680,Mobile Wallet,Dubai,UAE
+2023-07-06,Smart 6,Mobile,Infinix,3,910,2730,Mobile Wallet,Amman,Jordan
+2023-11-03,iPhone 14,Mobile,Apple,3,1033,3099,Mobile Wallet,Dubai,UAE
+2023-03-16,Zero 5G,Mobile,Infinix,2,415,830,Credit Card,Giza,Unknown
+2023-11-15,Mate 40,Mobile,Huawei,7,207,1449,Mobile Wallet,Riyadh,Saudi Arabia
+2023-04-08,Huawei Watch,Accessory,Huawei,2,1054,2108,Cash,Riyadh,Saudi Arabia
+2023-10-02,AirPods Pro,Accessory,Apple,8,136,1088,Mobile Wallet,Riyadh,Saudi Arabia
+2023-02-07,Smart 6,Mobile,Infinix,7,957,6699,Mobile Wallet,Giza,Unknown
+2023-08-05,Mate 40,Mobile,Huawei,8,540,4320,Mobile Wallet,Cairo,Egypt
+2023-04-10,Mate 40,Mobile,Huawei,1,114,114,Mobile Wallet,Riyadh,Saudi Arabia
+2023-09-16,Infinix Earbuds,Accessory,Infinix,10,119,1190,Cash,Dubai,UAE
+2023-06-23,Xiaomi Watch,Accessory,Xiaomi,7,470,3290,Mobile Wallet,Riyadh,Saudi Arabia
+2023-06-04,Smart 6,Mobile,Infinix,8,646,5168,Credit Card,Dubai,UAE
+2023-12-21,AirPods Pro,Accessory,Apple,3,284,852,Mobile Wallet,Beirut,Lebanon
+2023-09-02,Redmi Note 11,Mobile,Xiaomi,9,775,6975,Mobile Wallet,Giza,Unknown
+2023-04-12,Galaxy Watch,Accessory,Samsung,8,151,1208,Cash,Dubai,UAE
+2023-11-13,Redmi Note 11,Mobile,Xiaomi,6,149,894,Credit Card,Beirut,Lebanon
+2023-05-04,Redmi Note 12,Mobile,Xiaomi,2,224,448,Credit Card,Giza,Unknown
+2023-04-18,Zero 5G,Mobile,Infinix,1,1127,1127,Mobile Wallet,Giza,Unknown
+2023-07-05,P50,Mobile,Huawei,6,941,5646,Mobile Wallet,Dubai,UAE
+2023-10-05,Note 12,Mobile,Infinix,3,773,2319,Mobile Wallet,Amman,Jordan
+2023-01-01,iPhone 14,Mobile,Apple,7,670,4690,Mobile Wallet,Giza,Unknown
+2023-06-23,Redmi Note 11,Mobile,Xiaomi,5,508,2540,Cash,Beirut,Lebanon
+2023-04-28,Huawei Watch,Accessory,Huawei,1,1172,1172,Cash,Giza,Unknown
+2023-12-29,AirPods Pro,Accessory,Apple,5,546,2730,Mobile Wallet,Cairo,Egypt
+2023-10-20,Zero 5G,Mobile,Infinix,1,409,409,Credit Card,Amman,Jordan
+2023-06-11,P50,Mobile,Huawei,8,718,5744,Cash,Beirut,Lebanon
+2023-01-18,Zero 5G,Mobile,Infinix,9,1018,9162,Credit Card,Giza,Unknown
+2023-02-05,P50,Mobile,Huawei,6,1038,6228,Credit Card,Alexandria,Egypt
+2023-05-29,Xiaomi Watch,Accessory,Xiaomi,1,1001,1001,Mobile Wallet,Riyadh,Saudi Arabia
+2023-04-01,iPhone 14,Mobile,Apple,1,1099,1099,Cash,Cairo,Egypt
+2023-03-11,Xiaomi Watch,Accessory,Xiaomi,2,435,870,Mobile Wallet,Giza,Unknown
+2023-10-03,Smart 6,Mobile,Infinix,3,720,2160,Cash,Dubai,UAE
+2023-10-04,Huawei Watch,Accessory,Huawei,9,834,7506,Mobile Wallet,Beirut,Lebanon
+2023-02-03,Smart 6,Mobile,Infinix,1,392,392,Credit Card,Amman,Jordan
+2023-09-19,Huawei Watch,Accessory,Huawei,10,722,7220,Mobile Wallet,Alexandria,Egypt
+2023-01-31,Galaxy Buds,Accessory,Samsung,7,949,6643,Mobile Wallet,Alexandria,Egypt
+2023-03-18,Note 12,Mobile,Infinix,7,301,2107,Cash,Alexandria,Egypt
+2023-02-16,Mi Band,Accessory,Xiaomi,7,662,4634,Cash,Giza,Unknown
+2023-02-09,Redmi Note 12,Mobile,Xiaomi,5,703,3515,Mobile Wallet,Cairo,Egypt
+2023-10-27,Mi Band,Accessory,Xiaomi,3,693,2079,Mobile Wallet,Giza,Unknown
+2023-08-01,Note 12,Mobile,Infinix,5,221,1105,Cash,Cairo,Egypt
+2023-02-10,Note 12,Mobile,Infinix,5,227,1135,Credit Card,Giza,Unknown
+2023-02-11,Huawei Watch,Accessory,Huawei,8,156,1248,Mobile Wallet,Amman,Jordan
+2023-03-27,Galaxy Buds,Accessory,Samsung,9,931,8379,Credit Card,Giza,Unknown
+2023-10-04,Apple Watch,Accessory,Apple,4,288,1152,Cash,Beirut,Lebanon
+2023-01-04,Galaxy Buds,Accessory,Samsung,5,971,4855,Mobile Wallet,Giza,Unknown
+2023-09-25,Galaxy S22,Mobile,Samsung,4,799,3196,Mobile Wallet,Beirut,Lebanon
+2023-10-27,Galaxy S22,Mobile,Samsung,6,1152,6912,Credit Card,Alexandria,Egypt
+2023-10-31,Galaxy S21,Mobile,Samsung,8,696,5568,Credit Card,Dubai,UAE
+2023-10-01,Xiaomi Watch,Accessory,Xiaomi,3,499,1497,Credit Card,Alexandria,Egypt
+2023-11-03,Redmi Note 12,Mobile,Xiaomi,7,757,5299,Credit Card,Riyadh,Saudi Arabia
+2023-07-12,Infinix Earbuds,Accessory,Infinix,7,386,2702,Cash,Alexandria,Egypt
+2023-03-15,P50,Mobile,Huawei,7,107,749,Credit Card,Giza,Unknown
+2023-12-24,Mate 40,Mobile,Huawei,7,909,6363,Cash,Cairo,Egypt
+2023-12-07,iPhone 13,Mobile,Apple,5,813,4065,Credit Card,Amman,Jordan
+2023-09-03,Smart 6,Mobile,Infinix,5,207,1035,Cash,Alexandria,Egypt
+2023-11-19,P50,Mobile,Huawei,3,993,2979,Cash,Alexandria,Egypt
+2023-12-21,iPhone 14,Mobile,Apple,9,1138,10242,Cash,Alexandria,Egypt
+2023-03-21,Galaxy S22,Mobile,Samsung,1,1198,1198,Cash,Cairo,Egypt
+2023-07-24,P50,Mobile,Huawei,9,973,8757,Cash,Amman,Jordan
+2023-12-29,iPhone 13,Mobile,Apple,5,822,4110,Cash,Cairo,Egypt
+2023-02-05,Huawei Watch,Accessory,Huawei,7,499,3493,Credit Card,Riyadh,Saudi Arabia
+2023-06-29,Redmi Note 11,Mobile,Xiaomi,9,799,7191,Cash,Cairo,Egypt
+2023-08-01,FreeBuds,Accessory,Huawei,8,627,5016,Cash,Dubai,UAE
+2023-06-29,Huawei Watch,Accessory,Huawei,6,933,5598,Credit Card,Dubai,UAE
+2023-08-26,iPhone 14,Mobile,Apple,8,983,7864,Credit Card,Beirut,Lebanon
+2023-02-16,iPhone 14,Mobile,Apple,7,1140,7980,Mobile Wallet,Riyadh,Saudi Arabia
+2023-12-30,Huawei Watch,Accessory,Huawei,9,553,4977,Credit Card,Amman,Jordan
+2023-10-14,Xiaomi Watch,Accessory,Xiaomi,3,139,417,Cash,Cairo,Egypt
+2023-08-21,AirPods Pro,Accessory,Apple,9,975,8775,Mobile Wallet,Amman,Jordan
+2023-08-13,Infinix Earbuds,Accessory,Infinix,4,906,3624,Credit Card,Riyadh,Saudi Arabia
+2023-07-05,iPhone 13,Mobile,Apple,8,320,2560,Mobile Wallet,Beirut,Lebanon
+2023-01-15,Huawei Watch,Accessory,Huawei,3,1185,3555,Cash,Beirut,Lebanon
+2023-11-26,Redmi Note 12,Mobile,Xiaomi,8,445,3560,Mobile Wallet,Giza,Unknown
+2023-12-20,Apple Watch,Accessory,Apple,3,958,2874,Cash,Beirut,Lebanon
+2023-08-26,Galaxy Buds,Accessory,Samsung,6,635,3810,Credit Card,Riyadh,Saudi Arabia
+2023-06-30,Note 12,Mobile,Infinix,6,1009,6054,Cash,Giza,Unknown
+2023-08-25,Galaxy S22,Mobile,Samsung,6,227,1362,Cash,Riyadh,Saudi Arabia
+2023-12-16,Zero 5G,Mobile,Infinix,9,259,2331,Credit Card,Amman,Jordan
+2023-01-25,Zero 5G,Mobile,Infinix,4,1027,4108,Credit Card,Riyadh,Saudi Arabia
+2023-08-19,Galaxy S22,Mobile,Samsung,8,530,4240,Credit Card,Alexandria,Egypt
+2023-12-12,Apple Watch,Accessory,Apple,6,885,5310,Credit Card,Dubai,UAE
+2023-10-03,Mate 40,Mobile,Huawei,10,152,1520,Mobile Wallet,Dubai,UAE
+2023-06-07,AirPods Pro,Accessory,Apple,2,1182,2364,Credit Card,Giza,Unknown
+2023-10-03,FreeBuds,Accessory,Huawei,6,802,4812,Mobile Wallet,Amman,Jordan
+2023-10-02,Mi Band,Accessory,Xiaomi,9,1095,9855,Cash,Beirut,Lebanon
+2023-02-20,Note 12,Mobile,Infinix,6,410,2460,Credit Card,Dubai,UAE
+2023-03-19,AirPods Pro,Accessory,Apple,9,1172,10548,Credit Card,Alexandria,Egypt
+2023-01-23,Apple Watch,Accessory,Apple,10,411,4110,Mobile Wallet,Amman,Jordan
+2023-08-16,Note 12,Mobile,Infinix,6,230,1380,Cash,Amman,Jordan
+2023-01-06,Mi Band,Accessory,Xiaomi,10,1118,11180,Cash,Alexandria,Egypt
+2023-04-17,Galaxy S21,Mobile,Samsung,3,258,774,Credit Card,Amman,Jordan
+2023-10-23,Galaxy S22,Mobile,Samsung,3,262,786,Cash,Giza,Unknown
+2023-05-10,Mi Band,Accessory,Xiaomi,6,1000,6000,Cash,Dubai,UAE
+2023-06-27,Redmi Note 12,Mobile,Xiaomi,9,1113,10017,Cash,Alexandria,Egypt
+2023-04-21,Galaxy S22,Mobile,Samsung,10,391,3910,Mobile Wallet,Cairo,Egypt
+2023-04-26,Xiaomi Watch,Accessory,Xiaomi,2,615,1230,Mobile Wallet,Alexandria,Egypt
+2023-04-03,Note 12,Mobile,Infinix,4,882,3528,Cash,Giza,Unknown
+2023-03-26,Redmi Note 11,Mobile,Xiaomi,2,932,1864,Mobile Wallet,Amman,Jordan
+2023-01-13,iPhone 14,Mobile,Apple,6,1140,6840,Credit Card,Dubai,UAE
+2023-12-27,Note 12,Mobile,Infinix,2,601,1202,Cash,Beirut,Lebanon
+2023-05-01,Galaxy Buds,Accessory,Samsung,6,1107,6642,Mobile Wallet,Dubai,UAE
+2023-10-25,Galaxy S22,Mobile,Samsung,5,865,4325,Mobile Wallet,Alexandria,Egypt
+2023-10-18,Redmi Note 11,Mobile,Xiaomi,9,760,6840,Cash,Beirut,Lebanon
+2023-12-30,iPhone 14,Mobile,Apple,9,728,6552,Cash,Alexandria,Egypt
+2023-09-06,FreeBuds,Accessory,Huawei,1,915,915,Credit Card,Alexandria,Egypt
+2023-04-16,Note 12,Mobile,Infinix,9,670,6030,Credit Card,Beirut,Lebanon
+2023-08-11,Smart 6,Mobile,Infinix,10,218,2180,Mobile Wallet,Giza,Unknown
+2023-07-17,Zero 5G,Mobile,Infinix,8,162,1296,Cash,Alexandria,Egypt
+2023-11-27,Galaxy S22,Mobile,Samsung,5,190,950,Cash,Cairo,Egypt
+2023-05-19,Redmi Note 11,Mobile,Xiaomi,4,633,2532,Cash,Beirut,Lebanon
+2023-05-14,iPhone 14,Mobile,Apple,9,778,7002,Mobile Wallet,Dubai,UAE
+2023-06-28,Huawei Watch,Accessory,Huawei,8,112,896,Cash,Alexandria,Egypt
+2023-07-05,Galaxy Buds,Accessory,Samsung,4,1178,4712,Mobile Wallet,Dubai,UAE
+2023-01-06,Galaxy S21,Mobile,Samsung,8,686,5488,Cash,Giza,Unknown
+2023-06-13,iPhone 14,Mobile,Apple,2,234,468,Cash,Amman,Jordan
+2023-08-25,Mate 40,Mobile,Huawei,9,112,1008,Credit Card,Dubai,UAE
+2023-05-27,FreeBuds,Accessory,Huawei,5,104,520,Credit Card,Dubai,UAE
+2023-11-15,P50,Mobile,Huawei,1,316,316,Mobile Wallet,Amman,Jordan
+2023-12-05,FreeBuds,Accessory,Huawei,1,309,309,Credit Card,Amman,Jordan
+2023-06-02,Redmi Note 12,Mobile,Xiaomi,6,772,4632,Cash,Cairo,Egypt
+2023-10-17,Infinix Earbuds,Accessory,Infinix,8,122,976,Credit Card,Dubai,UAE
+2023-03-13,Galaxy Watch,Accessory,Samsung,2,1128,2256,Mobile Wallet,Riyadh,Saudi Arabia
+2023-04-04,Note 12,Mobile,Infinix,10,335,3350,Mobile Wallet,Riyadh,Saudi Arabia
+2023-09-17,Xiaomi Watch,Accessory,Xiaomi,3,786,2358,Mobile Wallet,Cairo,Egypt
+2023-07-14,Galaxy S21,Mobile,Samsung,4,1086,4344,Credit Card,Alexandria,Egypt
+2023-04-12,Galaxy S21,Mobile,Samsung,10,962,9620,Cash,Dubai,UAE
+2023-02-04,Mi Band,Accessory,Xiaomi,5,883,4415,Cash,Giza,Unknown
+2023-12-23,Note 12,Mobile,Infinix,1,867,867,Credit Card,Amman,Jordan

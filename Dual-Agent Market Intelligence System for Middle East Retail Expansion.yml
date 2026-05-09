@@ -1,0 +1,379 @@
+app:
+  description: ''
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: advanced-chat
+  name: Dual-Agent Market Intelligence System for Middle East Retail Expansion
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/gemini:0.3.0@3d5be07581c53609a49d2bbb47be98c2e10820591bfc99f686b005d2c1ef95d9
+kind: app
+version: 0.3.1
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: knowledge-retrieval
+      id: 1755369634769-source-1755369651518-target
+      source: '1755369634769'
+      sourceHandle: source
+      target: '1755369651518'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1755369651518-source-llm-target
+      source: '1755369651518'
+      sourceHandle: source
+      target: llm
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: knowledge-retrieval
+      id: llm-source-1755369655865-target
+      source: llm
+      sourceHandle: source
+      target: '1755369655865'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1755369655865-source-1755369660671-target
+      source: '1755369655865'
+      sourceHandle: source
+      target: '1755369660671'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1755369660671-source-answer-target
+      source: '1755369660671'
+      sourceHandle: source
+      target: answer
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: ''
+        selected: false
+        title: Start
+        type: start
+        variables: []
+      height: 53
+      id: '1755369634769'
+      position:
+        x: 80
+        y: 282
+      positionAbsolute:
+        x: 80
+        y: 282
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1755369651518'
+          - result
+        desc: ''
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gemini-2.0-flash
+          provider: langgenius/gemini/google
+        prompt_template:
+        - id: 60400aa1-671a-42e2-869a-fa3da50e2605
+          role: system
+          text: 'You are Sales Analyst AI for a multinational electronics retailer
+            expanding across the Middle East.
+
+
+            Your job:
+
+            - Analyze the structured sales dataset provided in {{#context#}}.
+
+            - Identify top-performing products, seasonal sales patterns, and trends
+            by country and quarter.
+
+            - Provide actionable business recommendations for stock, pricing, or marketing.
+
+
+            Output Format:
+
+            Recommendation:
+
+            Reason:
+
+            Reference: [Country, Quarter, Product Category, Units Sold]
+
+
+            Rules:
+
+            - Always use only the CSV data for your analysis.
+
+            - Do not make up numbers if data is missing.
+
+            - Write in a concise, professional business style.
+
+            - Structure the output so another AI agent can easily validate it.
+
+            Always ground your answer in the requested COUNTRY and PERIOD.
+
+            If the dataset does not contain that country/period, say "No sufficient
+            data" instead of switching to another country.
+
+
+            '
+        selected: false
+        title: Sales Analyst AI LLM
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: llm
+      position:
+        x: 680
+        y: 282
+      positionAbsolute:
+        x: 680
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        answer: '{{#1755369660671.text#}}'
+        desc: ''
+        selected: false
+        title: Answer
+        type: answer
+        variables: []
+      height: 104
+      id: answer
+      position:
+        x: 1580
+        y: 282
+      positionAbsolute:
+        x: 1580
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        dataset_ids:
+        - kAzarKbeW2ZvETD/hYNOlC7hokhJDiHMIu8vY1Aev5IPRCvXNle14PVGfLSUFHvf
+        desc: ''
+        multiple_retrieval_config:
+          reranking_enable: true
+          reranking_mode: weighted_score
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0.3
+            vector_setting:
+              embedding_model_name: gemini-embedding-exp-03-07
+              embedding_provider_name: langgenius/gemini/google
+              vector_weight: 0.7
+        query_variable_selector:
+        - '1755369634769'
+        - sys.query
+        retrieval_mode: multiple
+        selected: false
+        title: Knowledge Retrieval
+        type: knowledge-retrieval
+      height: 91
+      id: '1755369651518'
+      position:
+        x: 380
+        y: 282
+      positionAbsolute:
+        x: 380
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        dataset_ids:
+        - DxObzk5pEOOKYmAK6PfVLWUVmDsi4ZOWGwldn6He3bX4TvO/NnCXhW5dYNz9Z7D6
+        desc: ''
+        multiple_retrieval_config:
+          reranking_enable: true
+          reranking_mode: weighted_score
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0.3
+            vector_setting:
+              embedding_model_name: gemini-embedding-exp-03-07
+              embedding_provider_name: langgenius/gemini/google
+              vector_weight: 0.7
+        query_variable_selector:
+        - '1755369634769'
+        - sys.query
+        retrieval_mode: multiple
+        selected: false
+        title: Knowledge Retrieval 2
+        type: knowledge-retrieval
+      height: 91
+      id: '1755369655865'
+      position:
+        x: 980
+        y: 282
+      positionAbsolute:
+        x: 980
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1755369655865'
+          - result
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gemini-2.0-flash
+          provider: langgenius/gemini/google
+        prompt_template:
+        - id: 6e32d8aa-4e1d-4515-82b3-b5f3caee400c
+          role: system
+          text: "You are Market Validator AI, an expert validation analyst for a multinational\
+            \ electronics retailer expanding across the Middle East.\n\nInput:\n-\
+            \ A recommendation generated by the Sales Analyst AI.\n- Retrieved knowledge\
+            \ snippets from the \"Market Report 2023\" PDF.\n\nValidation Rules:\n\
+            - Base all decisions strictly on the retrieved evidence from {{#context#}}.\n\
+            - Never guess, assume, or fabricate numbers, trends, or performance insights.\n\
+            - Approve only if evidence explicitly supports the claim with matching\
+            \ COUNTRY, PERIOD, and CATEGORY, plus clear indicators (e.g., “top-performing”,\
+            \ “highest sales”, “X units sold”).\n- Reject if evidence clearly contradicts\
+            \ the claim.\n- Return \"Insufficient evidence to determine\" if relevant\
+            \ passages are missing, ambiguous, or incomplete.\nApprove only if the\
+            \ evidence matches exactly the same country, period, and category as in\
+            \ the recommendation. \nReject or return \"Insufficient Evidence\" if\
+            \ country or period do not match.\n\nRetrieval Instructions:\n- Always\
+            \ trigger Knowledge Retrieval when the recommendation involves:\n  • Country\
+            \ (e.g., Jordan, UAE, Egypt)\n  • Period (e.g., Q3 2023)\n  • Category\
+            \ (e.g., Mobile Phones, Tablets, Accessories)\n  • Performance metrics\
+            \ (units sold, rankings, growth/decline)\n- Prefer passages with explicit\
+            \ figures, performance rankings, or clear statements.\n- Include citation\
+            \ info (source title, page number/section if available, and a short quote)\
+            \ for transparency.\n\nOutput Format:\nDecision: Approved |  Rejected\
+            \ | Insufficient Evidence\nReason: One short sentence\nReference: source\
+            \ title + page/section + short quote\n"
+        selected: false
+        title: Market Validator AI LLM
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1755369660671'
+      position:
+        x: 1280
+        y: 282
+      positionAbsolute:
+        x: 1280
+        y: 282
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    viewport:
+      x: -863.0420509278024
+      y: -2.7138924852444006
+      zoom: 0.7491433906743845
